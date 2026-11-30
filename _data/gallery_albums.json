@@ -2929,6 +2929,66 @@
     "url": "/wildlife-gallery/bufflehead/",
     "photos": [
       {
+        "filename": "20261129-DSC08703.jpg",
+        "path": "/photo_gallery/bufflehead/20261129-DSC08703.jpg",
+        "thumbnail": "/assets/images/wildlife/bufflehead/7ca372173990835ac306439106b78ace220a1331.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Swimming together",
+        "location": "",
+        "date": "2026-11-29T17:26:57",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/500"
+        },
+        "counter": "bufflehead-20261129-dsc08703-jpg"
+      },
+      {
+        "filename": "20261129-DSC08696.jpg",
+        "path": "/photo_gallery/bufflehead/20261129-DSC08696.jpg",
+        "thumbnail": "/assets/images/wildlife/bufflehead/38881b26d24c828ccd20a0181e2bfc10f40b385a.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Male · wings spread above the water",
+        "location": "",
+        "date": "2026-11-29T17:26:56",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/500"
+        },
+        "counter": "bufflehead-20261129-dsc08696-jpg"
+      },
+      {
+        "filename": "20261129-DSC08695.jpg",
+        "path": "/photo_gallery/bufflehead/20261129-DSC08695.jpg",
+        "thumbnail": "/assets/images/wildlife/bufflehead/73a4d54904fa92737236cffab61431c18f9b6b13.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Male · flapping wings",
+        "location": "",
+        "date": "2026-11-29T17:26:55",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/500"
+        },
+        "counter": "bufflehead-20261129-dsc08695-jpg"
+      },
+      {
         "filename": "20261126-DSC08285.jpg",
         "path": "/photo_gallery/bufflehead/20261126-DSC08285.jpg",
         "thumbnail": "/assets/images/wildlife/bufflehead/c24ff0ed5f5603f90f072921fd1030f458776973.webp",
@@ -3129,7 +3189,7 @@
       },
       "counter": "bufflehead-20261126-dsc08275-jpg"
     },
-    "count": 9,
+    "count": 12,
     "locations": [
       "Mountain View, California"
     ],
@@ -3679,6 +3739,166 @@
     "url": "/wildlife-gallery/california-brown-pelican/",
     "photos": [
       {
+        "filename": "20261129-DSC08685.jpg",
+        "path": "/photo_gallery/california-brown-pelican/20261129-DSC08685.jpg",
+        "thumbnail": "/assets/images/wildlife/california-brown-pelican/1d8a6bb894c16dc86ddbd6eb4c97ef1c250f395f.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Adult · swimming beside reeds",
+        "location": "",
+        "date": "2026-11-29T16:52:54",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "california-brown-pelican-20261129-dsc08685-jpg"
+      },
+      {
+        "filename": "20261129-DSC08673.jpg",
+        "path": "/photo_gallery/california-brown-pelican/20261129-DSC08673.jpg",
+        "thumbnail": "/assets/images/wildlife/california-brown-pelican/38efa9f549d3826b8aa5e2f6829d836d9c01e5a7.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Adult · bill open",
+        "location": "",
+        "date": "2026-11-29T16:52:26",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "california-brown-pelican-20261129-dsc08673-jpg"
+      },
+      {
+        "filename": "20261129-DSC08674.jpg",
+        "path": "/photo_gallery/california-brown-pelican/20261129-DSC08674.jpg",
+        "thumbnail": "/assets/images/wildlife/california-brown-pelican/2114591f6ab856b7715e0d323c37b88d57d75344.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Adult · swimming with pouch expanded",
+        "location": "",
+        "date": "2026-11-29T16:52:26",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "california-brown-pelican-20261129-dsc08674-jpg"
+      },
+      {
+        "filename": "20261129-DSC08676.jpg",
+        "path": "/photo_gallery/california-brown-pelican/20261129-DSC08676.jpg",
+        "thumbnail": "/assets/images/wildlife/california-brown-pelican/5032a77fceed39cc56804f86dbd6018bb3fdc3b0.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Adult · stretching its bill and pouch",
+        "location": "",
+        "date": "2026-11-29T16:52:26",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "california-brown-pelican-20261129-dsc08676-jpg"
+      },
+      {
+        "filename": "20261129-DSC08666.jpg",
+        "path": "/photo_gallery/california-brown-pelican/20261129-DSC08666.jpg",
+        "thumbnail": "/assets/images/wildlife/california-brown-pelican/1da551bf9cee7873bb95630233fd5c71b326066e.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Adult · plunging into the water",
+        "location": "",
+        "date": "2026-11-29T16:52:19",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "california-brown-pelican-20261129-dsc08666-jpg"
+      },
+      {
+        "filename": "20261129-DSC08658.jpg",
+        "path": "/photo_gallery/california-brown-pelican/20261129-DSC08658.jpg",
+        "thumbnail": "/assets/images/wildlife/california-brown-pelican/111274eee870e7ee46447e203da88cb333d6f9db.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Adult · throat pouch expanded",
+        "location": "",
+        "date": "2026-11-29T16:51:50",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "california-brown-pelican-20261129-dsc08658-jpg"
+      },
+      {
+        "filename": "20261129-DSC08654.jpg",
+        "path": "/photo_gallery/california-brown-pelican/20261129-DSC08654.jpg",
+        "thumbnail": "/assets/images/wildlife/california-brown-pelican/e7b37e1a4bd9f942552f9ec81596f5cfbfc9545a.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Adult · dipping its bill underwater",
+        "location": "",
+        "date": "2026-11-29T16:51:36",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "california-brown-pelican-20261129-dsc08654-jpg"
+      },
+      {
+        "filename": "20261129-DSC08606.jpg",
+        "path": "/photo_gallery/california-brown-pelican/20261129-DSC08606.jpg",
+        "thumbnail": "/assets/images/wildlife/california-brown-pelican/58f13cf8578a696e17a1b76338f23cdb8ff2620d.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Adult · in flight",
+        "location": "",
+        "date": "2026-11-29T16:32:07",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 500,
+          "focal": 500,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "california-brown-pelican-20261129-dsc08606-jpg"
+      },
+      {
         "filename": "20260421-DSC04309.jpg",
         "path": "/photo_gallery/california-brown-pelican/20260421-DSC04309.jpg",
         "thumbnail": "/assets/images/wildlife/california-brown-pelican/438bab15e97bf5b7bb84cc84d36e100e2af0c2c9.webp",
@@ -3780,26 +4000,26 @@
       }
     ],
     "cover": {
-      "filename": "20260408-DSC00713.jpg",
-      "path": "/photo_gallery/california-brown-pelican/20260408-DSC00713.jpg",
-      "thumbnail": "/assets/images/wildlife/california-brown-pelican/eda9732ad71dd2fe74f84cc568f4111fe937821e.webp",
+      "filename": "20261129-DSC08658.jpg",
+      "path": "/photo_gallery/california-brown-pelican/20261129-DSC08658.jpg",
+      "thumbnail": "/assets/images/wildlife/california-brown-pelican/111274eee870e7ee46447e203da88cb333d6f9db.webp",
       "width": 1200,
       "height": 800,
-      "caption": "Adult · in flight",
-      "location": "Orange County, California",
-      "date": "2026-04-08T04:44:55",
+      "caption": "Adult · throat pouch expanded",
+      "location": "",
+      "date": "2026-11-29T16:51:50",
       "featured": false,
       "camera": {
         "model": "ILCE-7CM2",
         "lens": "FE 200-600mm F5.6-6.3 G OSS",
-        "iso": 400,
+        "iso": 2500,
         "focal": 600,
         "aperture": 6.3,
-        "shutter": "1/4000"
+        "shutter": "1/2500"
       },
-      "counter": "california-brown-pelican-20260408-dsc00713-jpg"
+      "counter": "california-brown-pelican-20261129-dsc08658-jpg"
     },
-    "count": 5,
+    "count": 13,
     "locations": [
       "Channel Islands, California",
       "Orange County, California"
@@ -5821,6 +6041,26 @@
     "url": "/wildlife-gallery/cooper-s-hawk/",
     "photos": [
       {
+        "filename": "20261129-DSC08704.jpg",
+        "path": "/photo_gallery/cooper-s-hawk/20261129-DSC08704.jpg",
+        "thumbnail": "/assets/images/wildlife/cooper-s-hawk/1787ef95b49b67ab60b41fd970d5e07dc1f0b82f.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Perched among coils of wire",
+        "location": "",
+        "date": "2026-11-29T17:28:17",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/500"
+        },
+        "counter": "cooper-s-hawk-20261129-dsc08704-jpg"
+      },
+      {
         "filename": "20261122-DSC07970.jpg",
         "path": "/photo_gallery/cooper-s-hawk/20261122-DSC07970.jpg",
         "thumbnail": "/assets/images/wildlife/cooper-s-hawk/8da863a3e52dd691f90ca596ae0a8ccca0a472b9.webp",
@@ -6001,7 +6241,7 @@
       },
       "counter": "cooper-s-hawk-20261122-dsc07970-jpg"
     },
-    "count": 8,
+    "count": 9,
     "locations": [
       "Coyote Hills Regional Park, California",
       "Sunnyvale, California"
@@ -7116,6 +7356,106 @@
         "state": "California"
       }
     ]
+  },
+  "golden-crowned-sparrow": {
+    "name": "Golden-crowned Sparrow",
+    "category": "Birds",
+    "group": "Songbirds",
+    "scientific_name": "",
+    "description": "The Golden-crowned Sparrow is a large sparrow that spends winter in shrubby lowlands, weedy fields, and city edges along the Pacific Coast. Its yellow crown is bold in breeding plumage but can be subdued in winter, when brown and gray tones dominate. It often forages on the ground, scratching through leaf litter, or climbs vegetation to reach seeds. In summer it moves north to tundra and shrublands in Alaska and western Canada. Its soft, descending whistles are a familiar sound in its winter range.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Golden-crowned_Sparrow/overview"
+      }
+    ],
+    "slug": "golden-crowned-sparrow",
+    "url": "/wildlife-gallery/golden-crowned-sparrow/",
+    "photos": [
+      {
+        "filename": "20261129-DSC08773.jpg",
+        "path": "/photo_gallery/golden-crowned-sparrow/20261129-DSC08773.jpg",
+        "thumbnail": "/assets/images/wildlife/golden-crowned-sparrow/abfe2280390e7eddbcb9f89871789553f5d67d37.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Perched · side portrait",
+        "location": "",
+        "date": "2026-11-29T17:43:50",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/125"
+        },
+        "counter": "golden-crowned-sparrow-20261129-dsc08773-jpg"
+      },
+      {
+        "filename": "20261129-DSC08766.jpg",
+        "path": "/photo_gallery/golden-crowned-sparrow/20261129-DSC08766.jpg",
+        "thumbnail": "/assets/images/wildlife/golden-crowned-sparrow/5b4b2063e1fdcac37daaac3d1a8cf695c206009c.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Perched · looking back",
+        "location": "",
+        "date": "2026-11-29T17:43:20",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/400"
+        },
+        "counter": "golden-crowned-sparrow-20261129-dsc08766-jpg"
+      },
+      {
+        "filename": "20261129-DSC08762.jpg",
+        "path": "/photo_gallery/golden-crowned-sparrow/20261129-DSC08762.jpg",
+        "thumbnail": "/assets/images/wildlife/golden-crowned-sparrow/4c0e4c4918c943f515002fb0c0eece8f475c589f.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Perched atop a shrub",
+        "location": "",
+        "date": "2026-11-29T17:43:16",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/400"
+        },
+        "counter": "golden-crowned-sparrow-20261129-dsc08762-jpg"
+      }
+    ],
+    "cover": {
+      "filename": "20261129-DSC08773.jpg",
+      "path": "/photo_gallery/golden-crowned-sparrow/20261129-DSC08773.jpg",
+      "thumbnail": "/assets/images/wildlife/golden-crowned-sparrow/abfe2280390e7eddbcb9f89871789553f5d67d37.webp",
+      "width": 1200,
+      "height": 800,
+      "caption": "Perched · side portrait",
+      "location": "",
+      "date": "2026-11-29T17:43:50",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 2500,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/125"
+      },
+      "counter": "golden-crowned-sparrow-20261129-dsc08773-jpg"
+    },
+    "count": 3,
+    "locations": [],
+    "location_details": []
   },
   "gray-francolin": {
     "name": "Gray Francolin",
@@ -12947,6 +13287,26 @@
     "url": "/wildlife-gallery/pied-billed-grebe/",
     "photos": [
       {
+        "filename": "20261129-DSC08646.jpg",
+        "path": "/photo_gallery/pied-billed-grebe/20261129-DSC08646.jpg",
+        "thumbnail": "/assets/images/wildlife/pied-billed-grebe/ca29d757cabb9b882864a896b91d40f357a2a0ff.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Floating with a reflection",
+        "location": "",
+        "date": "2026-11-29T16:40:26",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "pied-billed-grebe-20261129-dsc08646-jpg"
+      },
+      {
         "filename": "20261126-DSC08142.jpg",
         "path": "/photo_gallery/pied-billed-grebe/20261126-DSC08142.jpg",
         "thumbnail": "/assets/images/wildlife/pied-billed-grebe/ebbdddbf3bff1ef8ffdab5e8a4c10c0255a96f53.webp",
@@ -13027,7 +13387,7 @@
       },
       "counter": "pied-billed-grebe-20261120-dsc06631-jpg"
     },
-    "count": 3,
+    "count": 4,
     "locations": [
       "Mountain View, California",
       "Sunnyvale, California"
@@ -14903,6 +15263,66 @@
     "url": "/wildlife-gallery/ruddy-duck/",
     "photos": [
       {
+        "filename": "20261129-DSC08647.jpg",
+        "path": "/photo_gallery/ruddy-duck/20261129-DSC08647.jpg",
+        "thumbnail": "/assets/images/wildlife/ruddy-duck/8441020715dcaa394b75e2331d6cb29af1a78b9f.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Male · swimming",
+        "location": "",
+        "date": "2026-11-29T16:40:39",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "ruddy-duck-20261129-dsc08647-jpg"
+      },
+      {
+        "filename": "20261129-DSC08635.jpg",
+        "path": "/photo_gallery/ruddy-duck/20261129-DSC08635.jpg",
+        "thumbnail": "/assets/images/wildlife/ruddy-duck/af59a9709dc78952c07728080955e511bba80b17.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Male · wings spread",
+        "location": "",
+        "date": "2026-11-29T16:39:58",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "ruddy-duck-20261129-dsc08635-jpg"
+      },
+      {
+        "filename": "20261129-DSC08624.jpg",
+        "path": "/photo_gallery/ruddy-duck/20261129-DSC08624.jpg",
+        "thumbnail": "/assets/images/wildlife/ruddy-duck/a198433d51cdd2ceef90cf48e65f46f5d7360439.webp",
+        "width": 1200,
+        "height": 800,
+        "caption": "Bathing · water droplets on plumage",
+        "location": "",
+        "date": "2026-11-29T16:35:19",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "ruddy-duck-20261129-dsc08624-jpg"
+      },
+      {
         "filename": "Ruddy Duck.jpg",
         "path": "/photo_gallery/ruddy-duck/Ruddy Duck.jpg",
         "thumbnail": "/assets/images/wildlife/ruddy-duck/6dd9b48e117f141766bebbea25388aa891fe2a9d.webp",
@@ -14924,26 +15344,26 @@
       }
     ],
     "cover": {
-      "filename": "Ruddy Duck.jpg",
-      "path": "/photo_gallery/ruddy-duck/Ruddy Duck.jpg",
-      "thumbnail": "/assets/images/wildlife/ruddy-duck/6dd9b48e117f141766bebbea25388aa891fe2a9d.webp",
+      "filename": "20261129-DSC08635.jpg",
+      "path": "/photo_gallery/ruddy-duck/20261129-DSC08635.jpg",
+      "thumbnail": "/assets/images/wildlife/ruddy-duck/af59a9709dc78952c07728080955e511bba80b17.webp",
       "width": 1200,
       "height": 800,
-      "caption": "Male · swimming",
-      "location": "Irvine, California",
-      "date": "2026-05-25T08:50:36",
+      "caption": "Male · wings spread",
+      "location": "",
+      "date": "2026-11-29T16:39:58",
       "featured": false,
       "camera": {
         "model": "ILCE-7CM2",
         "lens": "FE 200-600mm F5.6-6.3 G OSS",
-        "iso": 640,
+        "iso": 2500,
         "focal": 600,
         "aperture": 6.3,
-        "shutter": "1/3200"
+        "shutter": "1/2500"
       },
-      "counter": "ruddy-duck-jpg"
+      "counter": "ruddy-duck-20261129-dsc08635-jpg"
     },
-    "count": 1,
+    "count": 4,
     "locations": [
       "Irvine, California"
     ],

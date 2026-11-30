@@ -1181,7 +1181,7 @@
       },
       "counter": "bufflehead-20261126-dsc08275-jpg"
     },
-    "count": 9,
+    "count": 12,
     "locations": [
       "Mountain View, California"
     ],
@@ -1306,26 +1306,26 @@
     "slug": "california-brown-pelican",
     "url": "/wildlife-gallery/california-brown-pelican/",
     "cover": {
-      "filename": "20260408-DSC00713.jpg",
-      "path": "/photo_gallery/california-brown-pelican/20260408-DSC00713.jpg",
-      "thumbnail": "/assets/images/wildlife/california-brown-pelican/eda9732ad71dd2fe74f84cc568f4111fe937821e.webp",
+      "filename": "20261129-DSC08658.jpg",
+      "path": "/photo_gallery/california-brown-pelican/20261129-DSC08658.jpg",
+      "thumbnail": "/assets/images/wildlife/california-brown-pelican/111274eee870e7ee46447e203da88cb333d6f9db.webp",
       "width": 1200,
       "height": 800,
-      "caption": "Adult · in flight",
-      "location": "Orange County, California",
-      "date": "2026-04-08T04:44:55",
+      "caption": "Adult · throat pouch expanded",
+      "location": "",
+      "date": "2026-11-29T16:51:50",
       "featured": false,
       "camera": {
         "model": "ILCE-7CM2",
         "lens": "FE 200-600mm F5.6-6.3 G OSS",
-        "iso": 400,
+        "iso": 2500,
         "focal": 600,
         "aperture": 6.3,
-        "shutter": "1/4000"
+        "shutter": "1/2500"
       },
-      "counter": "california-brown-pelican-20260408-dsc00713-jpg"
+      "counter": "california-brown-pelican-20261129-dsc08658-jpg"
     },
-    "count": 5,
+    "count": 13,
     "locations": [
       "Channel Islands, California",
       "Orange County, California"
@@ -2307,7 +2307,7 @@
       },
       "counter": "cooper-s-hawk-20261122-dsc07970-jpg"
     },
-    "count": 8,
+    "count": 9,
     "locations": [
       "Coyote Hills Regional Park, California",
       "Sunnyvale, California"
@@ -2630,6 +2630,44 @@
         "state": "California"
       }
     ]
+  },
+  {
+    "name": "Golden-crowned Sparrow",
+    "category": "Birds",
+    "group": "Songbirds",
+    "scientific_name": "",
+    "description": "The Golden-crowned Sparrow is a large sparrow that spends winter in shrubby lowlands, weedy fields, and city edges along the Pacific Coast. Its yellow crown is bold in breeding plumage but can be subdued in winter, when brown and gray tones dominate. It often forages on the ground, scratching through leaf litter, or climbs vegetation to reach seeds. In summer it moves north to tundra and shrublands in Alaska and western Canada. Its soft, descending whistles are a familiar sound in its winter range.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Golden-crowned_Sparrow/overview"
+      }
+    ],
+    "slug": "golden-crowned-sparrow",
+    "url": "/wildlife-gallery/golden-crowned-sparrow/",
+    "cover": {
+      "filename": "20261129-DSC08773.jpg",
+      "path": "/photo_gallery/golden-crowned-sparrow/20261129-DSC08773.jpg",
+      "thumbnail": "/assets/images/wildlife/golden-crowned-sparrow/abfe2280390e7eddbcb9f89871789553f5d67d37.webp",
+      "width": 1200,
+      "height": 800,
+      "caption": "Perched · side portrait",
+      "location": "",
+      "date": "2026-11-29T17:43:50",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 2500,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/125"
+      },
+      "counter": "golden-crowned-sparrow-20261129-dsc08773-jpg"
+    },
+    "count": 3,
+    "locations": [],
+    "location_details": []
   },
   {
     "name": "Gray Francolin",
@@ -4617,7 +4655,7 @@
       },
       "counter": "pied-billed-grebe-20261120-dsc06631-jpg"
     },
-    "count": 3,
+    "count": 4,
     "locations": [
       "Mountain View, California",
       "Sunnyvale, California"
@@ -5210,26 +5248,26 @@
     "slug": "ruddy-duck",
     "url": "/wildlife-gallery/ruddy-duck/",
     "cover": {
-      "filename": "Ruddy Duck.jpg",
-      "path": "/photo_gallery/ruddy-duck/Ruddy Duck.jpg",
-      "thumbnail": "/assets/images/wildlife/ruddy-duck/6dd9b48e117f141766bebbea25388aa891fe2a9d.webp",
+      "filename": "20261129-DSC08635.jpg",
+      "path": "/photo_gallery/ruddy-duck/20261129-DSC08635.jpg",
+      "thumbnail": "/assets/images/wildlife/ruddy-duck/af59a9709dc78952c07728080955e511bba80b17.webp",
       "width": 1200,
       "height": 800,
-      "caption": "Male · swimming",
-      "location": "Irvine, California",
-      "date": "2026-05-25T08:50:36",
+      "caption": "Male · wings spread",
+      "location": "",
+      "date": "2026-11-29T16:39:58",
       "featured": false,
       "camera": {
         "model": "ILCE-7CM2",
         "lens": "FE 200-600mm F5.6-6.3 G OSS",
-        "iso": 640,
+        "iso": 2500,
         "focal": 600,
         "aperture": 6.3,
-        "shutter": "1/3200"
+        "shutter": "1/2500"
       },
-      "counter": "ruddy-duck-jpg"
+      "counter": "ruddy-duck-20261129-dsc08635-jpg"
     },
-    "count": 1,
+    "count": 4,
     "locations": [
       "Irvine, California"
     ],

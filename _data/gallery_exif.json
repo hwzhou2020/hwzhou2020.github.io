@@ -759,6 +759,30 @@
     "aperture": 6.3,
     "shutter": "1/320"
   },
+  "bufflehead/20261129-DSC08695.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/500"
+  },
+  "bufflehead/20261129-DSC08696.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/500"
+  },
+  "bufflehead/20261129-DSC08703.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/500"
+  },
   "burrowing-owl/20261122-DSC06750.jpg": {
     "model": "ILCE-7CM2",
     "lens": "FE 200-600mm F5.6-6.3 G OSS",
@@ -966,6 +990,70 @@
     "focal": 600,
     "aperture": 8.0,
     "shutter": "1/640"
+  },
+  "california-brown-pelican/20261129-DSC08606.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 500,
+    "focal": 500,
+    "aperture": 6.3,
+    "shutter": "1/1250"
+  },
+  "california-brown-pelican/20261129-DSC08654.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/2500"
+  },
+  "california-brown-pelican/20261129-DSC08658.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/2500"
+  },
+  "california-brown-pelican/20261129-DSC08666.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/2500"
+  },
+  "california-brown-pelican/20261129-DSC08673.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/2500"
+  },
+  "california-brown-pelican/20261129-DSC08674.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/2500"
+  },
+  "california-brown-pelican/20261129-DSC08676.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/2500"
+  },
+  "california-brown-pelican/20261129-DSC08685.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/2500"
   },
   "california-condor/20260506-DSC06017.jpg": {
     "model": "ILCE-7CM2",
@@ -1439,6 +1527,14 @@
     "aperture": 6.3,
     "shutter": "1/2000"
   },
+  "cooper-s-hawk/20261129-DSC08704.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/500"
+  },
   "dark-eyed-junco/20260322-DSC07707.jpg": {
     "model": "ILCE-7CM2",
     "lens": "FE 200-600mm F5.6-6.3 G OSS",
@@ -1750,6 +1846,30 @@
     "focal": 600,
     "aperture": 6.3,
     "shutter": "1/100"
+  },
+  "golden-crowned-sparrow/20261129-DSC08762.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/400"
+  },
+  "golden-crowned-sparrow/20261129-DSC08766.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/400"
+  },
+  "golden-crowned-sparrow/20261129-DSC08773.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/125"
   },
   "gray-francolin/20261030-DSC04171.jpg": {
     "model": "ILCE-7CM2",
@@ -3287,6 +3407,14 @@
     "aperture": 6.3,
     "shutter": "1/800"
   },
+  "pied-billed-grebe/20261129-DSC08646.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/2500"
+  },
   "red-billed-leiothrix/20261101-DSC05906.jpg": {
     "model": "ILCE-7CM2",
     "lens": "FE 200-600mm F5.6-6.3 G OSS",
@@ -3790,6 +3918,30 @@
     "focal": 600,
     "aperture": 6.3,
     "shutter": "1/2000"
+  },
+  "ruddy-duck/20261129-DSC08624.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/2500"
+  },
+  "ruddy-duck/20261129-DSC08635.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/2500"
+  },
+  "ruddy-duck/20261129-DSC08647.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/2500"
   },
   "ruddy-duck/Ruddy Duck.jpg": {
     "model": "ILCE-7CM2",

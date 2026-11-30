@@ -1,0 +1,24 @@
+{
+  "name": "Golden-crowned Sparrow",
+  "category": "Birds",
+  "group": "Songbirds",
+  "cover": "20261129-DSC08773.jpg",
+  "description": "The Golden-crowned Sparrow is a large sparrow that spends winter in shrubby lowlands, weedy fields, and city edges along the Pacific Coast. Its yellow crown is bold in breeding plumage but can be subdued in winter, when brown and gray tones dominate. It often forages on the ground, scratching through leaf litter, or climbs vegetation to reach seeds. In summer it moves north to tundra and shrublands in Alaska and western Canada. Its soft, descending whistles are a familiar sound in its winter range.",
+  "references": [
+    {
+      "title": "Cornell Lab of Ornithology: All About Birds",
+      "url": "https://www.allaboutbirds.org/guide/Golden-crowned_Sparrow/overview"
+    }
+  ],
+  "photos": {
+    "20261129-DSC08762.jpg": {
+      "caption": "Perched atop a shrub"
+    },
+    "20261129-DSC08766.jpg": {
+      "caption": "Perched · looking back"
+    },
+    "20261129-DSC08773.jpg": {
+      "caption": "Perched · side portrait"
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "name": "California Brown Pelican",
   "category": "Birds",
   "group": "Waterbirds",
-  "cover": "20260408-DSC00713.jpg",
+  "cover": "20261129-DSC08658.jpg",
   "description": "The Brown Pelican is a large coastal seabird with a long bill and an expandable throat pouch. Along the Pacific Coast, it often travels in lines just above the waves or rests on offshore rocks, beaches, and harbor structures. It catches fish by diving from the air, then drains water from its pouch before swallowing its prey. Brown Pelicans nest in colonies, and their slow-looking wingbeats contrast with the speed and force of a fishing dive.",
   "references": [
     {
@@ -80,6 +80,30 @@
         ],
         "precision": "broad outing location; no GPS coordinates"
       }
+    },
+    "20261129-DSC08606.jpg": {
+      "caption": "Adult · in flight"
+    },
+    "20261129-DSC08654.jpg": {
+      "caption": "Adult · dipping its bill underwater"
+    },
+    "20261129-DSC08658.jpg": {
+      "caption": "Adult · throat pouch expanded"
+    },
+    "20261129-DSC08666.jpg": {
+      "caption": "Adult · plunging into the water"
+    },
+    "20261129-DSC08673.jpg": {
+      "caption": "Adult · bill open"
+    },
+    "20261129-DSC08674.jpg": {
+      "caption": "Adult · swimming with pouch expanded"
+    },
+    "20261129-DSC08676.jpg": {
+      "caption": "Adult · stretching its bill and pouch"
+    },
+    "20261129-DSC08685.jpg": {
+      "caption": "Adult · swimming beside reeds"
     }
   }
 }
