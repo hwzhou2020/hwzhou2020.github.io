@@ -221,6 +221,45 @@ window.addEventListener('load', function() {
         }
       }
 
+      /* A compact personal introduction below the research. */
+      .beyond-research-section {
+        margin-top: 40px;
+      }
+
+      .beyond-research-photos {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+        margin: 24px 0 16px;
+      }
+
+      .beyond-research-photos a {
+        display: block;
+        color: #1a365d;
+      }
+
+      .beyond-research-photos img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 3 / 2;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-bottom: 8px;
+      }
+
+      .beyond-research-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 24px;
+      }
+
+      @media (max-width: 600px) {
+        .beyond-research-photos {
+          grid-template-columns: 1fr;
+        }
+      }
+
       /* News Section Styling */
       .news-timeline {
         position: relative;
@@ -973,10 +1012,32 @@ window.addEventListener('load', function() {
       </div>
   </div>
 
+</section> <!-- End publications-section -->
+
+<section class="beyond-research-section" id="beyond-research" aria-labelledby="beyond-research-title">
+  <h2 id="beyond-research-title">Beyond Research</h2>
+  <p>Outside the lab, I enjoy tennis, table tennis, jogging, and hiking. Since finishing my PhD, I’ve also developed a passion for nature and wildlife photography, capturing fleeting moments in the wild.</p>
+
+  <div class="beyond-research-photos">
+    {% assign personal_album_slugs = "great-horned-owl,liwi,island-fox" | split: "," %}
+    {% for slug in personal_album_slugs %}
+      {% assign personal_album = site.data.gallery_albums[slug] %}
+      {% if personal_album %}
+      <a href="{{ personal_album.url | relative_url }}">
+        <img src="{{ personal_album.cover.thumbnail | relative_url }}" alt="{{ personal_album.name | escape }}" width="{{ personal_album.cover.width }}" height="{{ personal_album.cover.height }}" loading="lazy" decoding="async">
+        <span>{{ personal_album.name | escape }}</span>
+      </a>
+      {% endif %}
+    {% endfor %}
+  </div>
+  <p class="beyond-research-links">
+    <a href="{{ '/wildlife-gallery/' | relative_url }}">Explore the Wildlife Gallery</a>
+    <a href="{{ '/beyond-research/' | relative_url }}">More about me</a>
+  </p>
+</section>
+
 <div class="clustermaps-widget">
 <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ecf4d6&w=a&t=tt&d=_uUi94cpmcNCyRUHW_7GZIypCW8NCGmk_sE5ee3tpvc&co=265073&ct=ffffff&cmo=2d9596&cmn=9ad0c2'></script> 
 </div>
 
-<!-- https://clustrmaps.com/site/1bxh8 --> 
-
-</section> <!-- End publications-section -->
+<!-- https://clustrmaps.com/site/1bxh8 -->

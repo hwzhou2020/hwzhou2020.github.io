@@ -22,7 +22,7 @@ Use the existing publication blocks in `_pages/publications.md` (image, title, v
 Edit `_config.yml` to change name, tagline, email, social links, and SEO metadata. Additional navigation labels live in `_data/navigation.yml`.
 
 ### Homepage structure
-- `_pages/about.html`: main content and news timeline (converted from Markdown to HTML for JavaScript-driven behavior)
+- `_pages/about.html`: main content, news timeline, selected publications, and a compact Beyond Research section with wildlife photos. The full activities page remains at `/beyond-research/`, linked through “More about me”.
 - `_pages/publications.md`: detailed publication grid
 - `_sass` and `assets/css`: house style overrides and animations
 
