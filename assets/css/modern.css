@@ -290,6 +290,7 @@ body .portfolio-back-to-top {
   text-decoration: none;
   box-shadow: 0 4px 16px #2e2d2914;
 }
+body .portfolio-back-to-top[hidden] { display: none; }
 body .portfolio-back-to-top:hover {
   color: var(--accent);
   background: var(--accent-soft);

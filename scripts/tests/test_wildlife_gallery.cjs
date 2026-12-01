@@ -23,7 +23,7 @@ function element(properties = {}) {
 }
 
 function run(document) {
-  vm.runInNewContext(source, { document, window: { location: {} } });
+  vm.runInNewContext(source, { document, window: { location: {}, addEventListener() {} } });
 }
 
 test('species search, combined filters, pagination, and no-results state', () => {
@@ -187,4 +187,57 @@ test('150-photo album loads in batches; viewer retains camera info and keyboard 
   for (let index = 0; index < 6; index++) album.querySelector('[data-photos-more]').fire('click');
   assert.equal(photos.filter(photo => !photo.hidden).length, 150);
   assert.equal(album.querySelector('[data-photos-more]').hidden, true);
+});
+
+test('All species return reveals a later album and restores saved filters and batch size', () => {
+  function visit(saved) {
+    const lifecycle = {};
+    const storage = new Map(saved ? [['wildlife-return-owl-29', JSON.stringify(saved)]] : []);
+    const cards = Array.from({ length: 35 }, (_, index) => element({
+      id: `species-owl-${index}`,
+      dataset: { albumSlug: `owl-${index}`, name: `Owl ${index}`, category: 'Birds', group: '' },
+      scrollIntoView() { this.scrolled = true; },
+    }));
+    const selectors = {};
+    ['species-search', 'category-filter', 'group-filter', 'bird-group-label',
+      'species-more', 'species-empty', 'species-results'].forEach(name => {
+      selectors[`[data-${name}]`] = element();
+    });
+    selectors['.wildlife-filters'] = element();
+    selectors['[data-species-card]'] = cards;
+    selectors['[data-album-slug]'] = cards;
+    const browser = element({ selectors, contains(card) { return cards.includes(card); } });
+    vm.runInNewContext(source, {
+      document: {
+        querySelector(selector) { return selector === '[data-species-browser]' ? browser : null; },
+        getElementById(id) { return cards.find(card => card.id === id); },
+      },
+      window: {
+        location: { hash: '#species-owl-29' },
+        addEventListener(name, callback) { lifecycle[name] = callback; },
+        sessionStorage: { getItem(key) { return storage.get(key) || null; }, setItem(key, value) { storage.set(key, value); } },
+        requestAnimationFrame(callback) { callback(); },
+      },
+    });
+    assert.equal(cards[29].hidden, false);
+    assert.equal(cards[29].scrolled, true);
+    assert.equal(cards[29].focused, true);
+    cards[29].hidden = true;
+    cards[29].scrolled = false;
+    lifecycle.pageshow();
+    assert.equal(cards[29].hidden, false);
+    assert.equal(cards[29].scrolled, true);
+    cards[29].hidden = true;
+    lifecycle.hashchange();
+    assert.equal(cards[29].hidden, false);
+    cards[29].fire('click');
+    return { selectors, stored: JSON.parse(storage.get('wildlife-return-owl-29')) };
+  }
+  const direct = visit(null);
+  assert.equal(direct.stored.limit, 48);
+  const restored = visit({ target: 'species-owl-29', filters: ['Owl', 'Birds', '', '', '', ''], limit: 48 });
+  assert.equal(restored.selectors['[data-species-search]'].value, 'Owl');
+  assert.equal(restored.selectors['[data-category-filter]'].value, 'Birds');
+  assert.equal(restored.stored.limit, 48);
+  assert.equal(restored.stored.target, 'species-owl-29');
 });

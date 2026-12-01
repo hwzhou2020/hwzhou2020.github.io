@@ -86,9 +86,69 @@
       });
     });
     more.addEventListener('click', function () { limit += batchSize; filterSpecies(); });
+    // Keep the originating filters and expanded batches for each visited album.
+    var controls = [search, category, group, country, state, place];
+    browser.querySelectorAll('[data-album-slug]').forEach(function (card) {
+      function rememberGallery() {
+        try {
+          window.sessionStorage.setItem('wildlife-return-' + card.dataset.albumSlug, JSON.stringify({
+            target: card.id,
+            filters: controls.map(function (control) { return control ? control.value : ''; }),
+            limit: limit
+          }));
+        } catch (error) { /* Gallery links also work when storage is unavailable. */ }
+      }
+      card.addEventListener('click', rememberGallery);
+      card.addEventListener('auxclick', rememberGallery);
+    });
     browser.querySelector('.wildlife-filters').hidden = false;
     refreshLocations();
+    function restoreGalleryPosition() {
+      var returnId = (window.location.hash || '').slice(1);
+      var returnSlug = returnId.indexOf('species-') === 0 ? returnId.slice(8) : '';
+      if (!returnSlug) { return; }
+      var target = document.getElementById(returnId);
+      var saved = null;
+      try {
+        saved = JSON.parse(window.sessionStorage.getItem('wildlife-return-' + returnSlug));
+      } catch (error) { /* Fall back to the species anchor. */ }
+      if (saved && Array.isArray(saved.filters)) {
+        controls.forEach(function (control, index) {
+          if (control) {
+            control.value = saved.filters[index] || '';
+            if (control === country || control === state) { refreshLocations(); }
+          }
+        });
+        limit = Math.max(batchSize, Number(saved.limit) || batchSize);
+        target = document.getElementById(saved.target) || target;
+      }
+      if (!target || !browser.contains(target)) { return; }
+
+      // Reveal the target before scrolling, including batches not yet expanded.
+      // Use its position among filtered matches, not the unfiltered collection.
+      limit = cards.length;
+      filterSpecies();
+      if (target.hidden || (highlights && highlights.hidden && highlights.contains(target))) {
+        controls.forEach(function (control) { if (control) control.value = ''; });
+        refreshLocations();
+        filterSpecies();
+      }
+      var visibleCards = cards.filter(function (card) { return !card.hidden; });
+      var required = Math.ceil((visibleCards.indexOf(target) + 1) / batchSize) * batchSize;
+      limit = Math.max(batchSize, required, saved ? Number(saved.limit) || 0 : 0);
+      filterSpecies();
+      window.requestAnimationFrame(function () {
+        target.scrollIntoView({ block: 'center', behavior: 'instant' });
+        target.focus({ preventScroll: true });
+      });
+    }
     filterSpecies();
+    restoreGalleryPosition();
+    // Fragment navigation and restored pages do not rerun this script. On a
+    // fresh load, restore again after images and browser scroll restoration.
+    window.addEventListener('pageshow', restoreGalleryPosition);
+    window.addEventListener('hashchange', restoreGalleryPosition);
+
   }
 
   var album = document.querySelector('[data-species-album]');

@@ -1,5 +1,5 @@
 {% assign card_album = include.album %}
-<a class="wildlife-species-card" href="{{ card_album.url | relative_url }}"
+<a id="{% if include.highlight %}highlight{% else %}species{% endif %}-{{ card_album.slug }}" data-album-slug="{{ card_album.slug }}" class="wildlife-species-card" href="{{ card_album.url | relative_url }}"
    {% if include.highlight %}data-highlight-card{% else %}
    data-species-card data-name="{{ card_album.name | escape }} {{ card_album.scientific_name | escape }}"
    data-category="{{ card_album.category | escape }}" data-group="{{ card_album.group | escape }}"
