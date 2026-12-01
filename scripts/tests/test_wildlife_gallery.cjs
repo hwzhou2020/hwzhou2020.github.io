@@ -23,7 +23,7 @@ function element(properties = {}) {
 }
 
 function run(document) {
-  vm.runInNewContext(source, { document, window: { location: {}, addEventListener() {} } });
+  vm.runInNewContext(source, { URLSearchParams, document, window: { location: {}, addEventListener() {} } });
 }
 
 test('species search, combined filters, pagination, and no-results state', () => {
@@ -208,12 +208,13 @@ test('All species return reveals a later album and restores saved filters and ba
     selectors['[data-album-slug]'] = cards;
     const browser = element({ selectors, contains(card) { return cards.includes(card); } });
     vm.runInNewContext(source, {
+      URLSearchParams,
       document: {
         querySelector(selector) { return selector === '[data-species-browser]' ? browser : null; },
         getElementById(id) { return cards.find(card => card.id === id); },
       },
       window: {
-        location: { hash: '#species-owl-29' },
+        location: { search: '?species=owl-29' },
         addEventListener(name, callback) { lifecycle[name] = callback; },
         sessionStorage: { getItem(key) { return storage.get(key) || null; }, setItem(key, value) { storage.set(key, value); } },
         requestAnimationFrame(callback) { callback(); },

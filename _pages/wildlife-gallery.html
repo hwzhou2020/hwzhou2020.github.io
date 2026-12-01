@@ -16,7 +16,7 @@ gallery_highlights:
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/wildlife.css' | relative_url }}">
-<script src="{{ '/assets/js/wildlife-gallery.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/wildlife-gallery.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 
 {% assign albums = site.data.gallery_index | sort_natural: 'name' %}
 {% assign categories = albums | map: 'category' | uniq | sort %}

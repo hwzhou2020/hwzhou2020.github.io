@@ -104,8 +104,10 @@
     browser.querySelector('.wildlife-filters').hidden = false;
     refreshLocations();
     function restoreGalleryPosition() {
+      var returnSlug = new URLSearchParams(window.location.search || '').get('species');
       var returnId = (window.location.hash || '').slice(1);
-      var returnSlug = returnId.indexOf('species-') === 0 ? returnId.slice(8) : '';
+      if (returnSlug) { returnId = 'species-' + returnSlug; }
+      else { returnSlug = returnId.indexOf('species-') === 0 ? returnId.slice(8) : ''; }
       if (!returnSlug) { return; }
       var target = document.getElementById(returnId);
       var saved = null;
