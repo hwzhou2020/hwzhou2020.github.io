@@ -140,6 +140,97 @@
         "outing_date": "2026-11-26",
         "precision": "city"
       }
+    },
+    "20261205-DSC08808.jpg": {
+      "caption": "Male · perched on a branch",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      },
+      "identification": {
+        "sex": "male",
+        "source": "Photographer confirmed all December 5 Belted Kingfishers are male."
+      }
+    },
+    "20261205-DSC08814.jpg": {
+      "caption": "Male · watching from a perch",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      },
+      "identification": {
+        "sex": "male",
+        "source": "Photographer confirmed all December 5 Belted Kingfishers are male."
+      }
+    },
+    "20261205-DSC08822.jpg": {
+      "caption": "Male · wings raised in flight",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      },
+      "identification": {
+        "sex": "male",
+        "source": "Photographer confirmed all December 5 Belted Kingfishers are male."
+      }
+    },
+    "20261205-DSC08823.jpg": {
+      "caption": "Male · banking in flight",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      },
+      "identification": {
+        "sex": "male",
+        "source": "Photographer confirmed all December 5 Belted Kingfishers are male."
+      }
+    },
+    "20261205-DSC08827.jpg": {
+      "caption": "Male · turning in flight",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      },
+      "identification": {
+        "sex": "male",
+        "source": "Photographer confirmed all December 5 Belted Kingfishers are male."
+      }
+    },
+    "20261205-DSC08828.jpg": {
+      "caption": "Male · in flight",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      },
+      "identification": {
+        "sex": "male",
+        "source": "Photographer confirmed all December 5 Belted Kingfishers are male."
+      }
+    },
+    "20261205-DSC08829.jpg": {
+      "caption": "Male · wings spread",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      },
+      "identification": {
+        "sex": "male",
+        "source": "Photographer confirmed all December 5 Belted Kingfishers are male."
+      }
     }
   }
 }

@@ -581,11 +581,17 @@
       },
       "counter": "belted-kingsfisher-20261119-dsc06303-jpg"
     },
-    "count": 10,
+    "count": 17,
     "locations": [
+      "Campbell, California",
       "Sunnyvale, California"
     ],
     "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Sunnyvale, California",
         "country": "United States",
@@ -789,13 +795,19 @@
       },
       "counter": "night-heron-20261029-dsc03194-jpg"
     },
-    "count": 6,
+    "count": 11,
     "locations": [
+      "Campbell, California",
       "Los Angeles County Arboretum, California",
       "Maui, Hawaii",
       "Mountain View, California"
     ],
     "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Los Angeles County Arboretum, California",
         "country": "United States",
@@ -1162,30 +1174,36 @@
     "slug": "bufflehead",
     "url": "/wildlife-gallery/bufflehead/",
     "cover": {
-      "filename": "20261126-DSC08275.jpg",
-      "path": "/photo_gallery/bufflehead/20261126-DSC08275.jpg",
-      "thumbnail": "/assets/images/wildlife/bufflehead/4321b9819556a27429bc70e28f9a9476faac7050.webp",
-      "width": 1200,
-      "height": 800,
-      "caption": "Male · swimming in evening light",
-      "location": "Mountain View, California",
-      "date": "2026-11-26T17:55:41",
+      "filename": "20261205-DSC09369.jpg",
+      "path": "/photo_gallery/bufflehead/20261205-DSC09369.jpg",
+      "thumbnail": "/assets/images/wildlife/bufflehead/abb8c9ef389330ea9594a5b6c7bfc0730b5a4c6b.webp",
+      "width": 2153,
+      "height": 1435,
+      "caption": "Male · swimming",
+      "location": "Campbell, California",
+      "date": "2026-12-05T16:43:37",
       "featured": false,
       "camera": {
         "model": "ILCE-7CM2",
         "lens": "FE 200-600mm F5.6-6.3 G OSS",
-        "iso": 2500,
+        "iso": 1250,
         "focal": 600,
         "aperture": 6.3,
-        "shutter": "1/500"
+        "shutter": "1/1250"
       },
-      "counter": "bufflehead-20261126-dsc08275-jpg"
+      "counter": "bufflehead-20261205-dsc09369-jpg"
     },
-    "count": 12,
+    "count": 13,
     "locations": [
+      "Campbell, California",
       "Mountain View, California"
     ],
     "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Mountain View, California",
         "country": "United States",
@@ -2084,6 +2102,52 @@
     ]
   },
   {
+    "name": "Common Goldeneye",
+    "category": "Birds",
+    "group": "Waterbirds",
+    "scientific_name": "",
+    "description": "The Common Goldeneye is a diving duck with a large, angular head and a bright yellow eye. Adult males have a dark, glossy head, a round white cheek patch, and a striking black-and-white body. Females have brown heads and gray bodies. They dive for aquatic invertebrates and fish, often surfacing some distance from where they disappeared. In winter they gather on lakes, rivers, and sheltered coastal waters. Breeding birds use tree cavities in northern forests, sometimes occupying suitable nest boxes.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Common_Goldeneye/overview"
+      }
+    ],
+    "slug": "common-goldeneye",
+    "url": "/wildlife-gallery/common-goldeneye/",
+    "cover": {
+      "filename": "20261205-DSC08994.jpg",
+      "path": "/photo_gallery/common-goldeneye/20261205-DSC08994.jpg",
+      "thumbnail": "/assets/images/wildlife/common-goldeneye/0a4b64606d08426eb95dd2ccb6dccee31c8e7cd6.webp",
+      "width": 2317,
+      "height": 1545,
+      "caption": "Male · swimming in profile",
+      "location": "Campbell, California",
+      "date": "2026-12-05T16:02:54",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 1250,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/2500"
+      },
+      "counter": "common-goldeneye-20261205-dsc08994-jpg"
+    },
+    "count": 3,
+    "locations": [
+      "Campbell, California"
+    ],
+    "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  {
     "name": "Common Merganser",
     "category": "Birds",
     "group": "Waterbirds",
@@ -2098,30 +2162,36 @@
     "slug": "common-merganser",
     "url": "/wildlife-gallery/common-merganser/",
     "cover": {
-      "filename": "20260815-DSC01688.jpg",
-      "path": "/photo_gallery/common-merganser/20260815-DSC01688.jpg",
-      "thumbnail": "/assets/images/wildlife/common-merganser/e322c4efaf7bb6ee46cf7b92edb2c7e18a07366d.webp",
-      "width": 1200,
-      "height": 800,
-      "caption": "Likely immature · swimming",
-      "location": "Stevens Creek area, California",
-      "date": "2026-08-15T12:48:31",
+      "filename": "20261205-DSC09457.jpg",
+      "path": "/photo_gallery/common-merganser/20261205-DSC09457.jpg",
+      "thumbnail": "/assets/images/wildlife/common-merganser/b570c5e71f9b4ebec49768983e1ca12f96547be9.webp",
+      "width": 3504,
+      "height": 2336,
+      "caption": "Swimming with a reflection",
+      "location": "Campbell, California",
+      "date": "2026-12-05T16:50:49",
       "featured": false,
       "camera": {
         "model": "ILCE-7CM2",
         "lens": "FE 200-600mm F5.6-6.3 G OSS",
-        "iso": 400,
+        "iso": 2000,
         "focal": 600,
         "aperture": 6.3,
-        "shutter": "1/2000"
+        "shutter": "1/1000"
       },
-      "counter": "common-merganser-20260815-dsc01688-jpg"
+      "counter": "common-merganser-20261205-dsc09457-jpg"
     },
-    "count": 1,
+    "count": 11,
     "locations": [
+      "Campbell, California",
       "Stevens Creek area, California"
     ],
     "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Stevens Creek area, California",
         "country": "United States",
@@ -2411,13 +2481,19 @@
       },
       "counter": "double-crested-cormorant-20260408-dsc00881-jpg"
     },
-    "count": 10,
+    "count": 12,
     "locations": [
+      "Campbell, California",
       "Channel Islands, California",
       "Orange County, California",
       "Sunnyvale, California"
     ],
     "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Channel Islands, California",
         "country": "United States",
@@ -2801,12 +2877,18 @@
       },
       "counter": "great-egret-20260415-dsc02269-jpg"
     },
-    "count": 6,
+    "count": 17,
     "locations": [
+      "Campbell, California",
       "Orange County, California",
       "Sunnyvale, California"
     ],
     "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Orange County, California",
         "country": "United States",
@@ -3004,6 +3086,52 @@
     "location_details": [
       {
         "name": "Irvine, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  {
+    "name": "Green Heron",
+    "category": "Birds",
+    "group": "Waterbirds",
+    "scientific_name": "",
+    "description": "The Green Heron is a small, stocky heron that often watches the water from a sheltered bank or low perch. Good light reveals its dark green back, chestnut neck, and pointed bill. Its neck can stretch surprisingly far when it strikes at a fish. Rather than standing prominently in open wetlands, it often stays near cover, where patience helps reveal it among branches and reeds. Green Herons sometimes drop insects or other small objects onto the surface as bait to attract fish.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Green_Heron/overview"
+      }
+    ],
+    "slug": "green-heron",
+    "url": "/wildlife-gallery/green-heron/",
+    "cover": {
+      "filename": "20261205-DSC09250.jpg",
+      "path": "/photo_gallery/green-heron/20261205-DSC09250.jpg",
+      "thumbnail": "/assets/images/wildlife/green-heron/45a466728a63d0e1271da0699a2e9d8b7cbab303.webp",
+      "width": 1827,
+      "height": 1218,
+      "caption": "Watching the shallows",
+      "location": "Campbell, California",
+      "date": "2026-12-05T16:32:23",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 1000,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/640"
+      },
+      "counter": "green-heron-20261205-dsc09250-jpg"
+    },
+    "count": 3,
+    "locations": [
+      "Campbell, California"
+    ],
+    "location_details": [
+      {
+        "name": "Campbell, California",
         "country": "United States",
         "state": "California"
       }
@@ -3280,6 +3408,52 @@
     "location_details": [
       {
         "name": "Pescadero area, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  {
+    "name": "Hooded Merganser",
+    "category": "Birds",
+    "group": "Waterbirds",
+    "scientific_name": "",
+    "description": "The Hooded Merganser is a small diving duck with a thin bill and a crest that can dramatically change the shape of its head. Adult males display a bold white patch within a black crest, while females have warm cinnamon-brown crests. These ducks frequent ponds and rivers, diving to catch fish, crayfish, and aquatic insects. Their narrow, serrated bills help grip slippery prey. A resting bird can appear quite different from one with its crest fully raised, making posture an important clue when watching them.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Hooded_Merganser/overview"
+      }
+    ],
+    "slug": "hooded-merganser",
+    "url": "/wildlife-gallery/hooded-merganser/",
+    "cover": {
+      "filename": "20261205-DSC08864.jpg",
+      "path": "/photo_gallery/hooded-merganser/20261205-DSC08864.jpg",
+      "thumbnail": "/assets/images/wildlife/hooded-merganser/d3a4823f67fc1c99f972ac67222699cd5091a438.webp",
+      "width": 1241,
+      "height": 827,
+      "caption": "Swimming with crest raised",
+      "location": "Campbell, California",
+      "date": "2026-12-05T15:52:43",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 2500,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/2500"
+      },
+      "counter": "hooded-merganser-20261205-dsc08864-jpg"
+    },
+    "count": 3,
+    "locations": [
+      "Campbell, California"
+    ],
+    "location_details": [
+      {
+        "name": "Campbell, California",
         "country": "United States",
         "state": "California"
       }
@@ -4655,12 +4829,18 @@
       },
       "counter": "pied-billed-grebe-20261120-dsc06631-jpg"
     },
-    "count": 4,
+    "count": 5,
     "locations": [
+      "Campbell, California",
       "Mountain View, California",
       "Sunnyvale, California"
     ],
     "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Mountain View, California",
         "country": "United States",
@@ -5700,6 +5880,52 @@
     ]
   },
   {
+    "name": "Spotted Sandpiper",
+    "category": "Birds",
+    "group": "Shorebirds & Gulls",
+    "scientific_name": "",
+    "description": "The Spotted Sandpiper is a small shorebird often recognized by its persistent tail-bobbing as it walks along the water’s edge. Breeding birds have dark spots across white underparts, but these markings disappear in nonbreeding plumage. A white patch curves upward in front of the folded wing, offering a useful clue throughout the year. It searches shorelines for small animals, moving quickly and sometimes darting toward prey. Its fluttering flight and habit of appearing alone or in small groups make it distinctive among shorebirds.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Spotted_Sandpiper/overview"
+      }
+    ],
+    "slug": "spotted-sandpiper",
+    "url": "/wildlife-gallery/spotted-sandpiper/",
+    "cover": {
+      "filename": "20261205-DSC09218.jpg",
+      "path": "/photo_gallery/spotted-sandpiper/20261205-DSC09218.jpg",
+      "thumbnail": "/assets/images/wildlife/spotted-sandpiper/f6019d2c2b51281fb4a922b16a1f29076d195fb1.webp",
+      "width": 1860,
+      "height": 1240,
+      "caption": "Wading with a reflection",
+      "location": "Campbell, California",
+      "date": "2026-12-05T16:24:37",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 1600,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/3200"
+      },
+      "counter": "spotted-sandpiper-20261205-dsc09218-jpg"
+    },
+    "count": 2,
+    "locations": [
+      "Campbell, California"
+    ],
+    "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  {
     "name": "Spotted Towhee",
     "category": "Birds",
     "group": "Songbirds",
@@ -6674,6 +6900,52 @@
       },
       {
         "name": "Orange County, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  {
+    "name": "Wilson's Snipe",
+    "category": "Birds",
+    "group": "Shorebirds & Gulls",
+    "scientific_name": "",
+    "description": "Wilson’s Snipe is a stocky shorebird with a remarkably long bill and intricate brown, buff, and dark markings. Stripes along the head and back help it blend into marsh vegetation, while the bill probes soft ground for small invertebrates. It can be difficult to spot until movement reveals it among wet grasses or shallow water. When flushed, it often escapes in fast, erratic flight. During breeding displays, air passing over specialized tail feathers produces its distinctive winnowing sound.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Wilsons_Snipe/overview"
+      }
+    ],
+    "slug": "wilson-s-snipe",
+    "url": "/wildlife-gallery/wilson-s-snipe/",
+    "cover": {
+      "filename": "20261205-DSC09084.jpg",
+      "path": "/photo_gallery/wilson-s-snipe/20261205-DSC09084.jpg",
+      "thumbnail": "/assets/images/wildlife/wilson-s-snipe/f56ba812191e8286b6e4e671ef8d15310e2536ad.webp",
+      "width": 2595,
+      "height": 1730,
+      "caption": "Wading · side profile",
+      "location": "Campbell, California",
+      "date": "2026-12-05T16:10:55",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 1250,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/4000"
+      },
+      "counter": "wilson-s-snipe-20261205-dsc09084-jpg"
+    },
+    "count": 10,
+    "locations": [
+      "Campbell, California"
+    ],
+    "location_details": [
+      {
+        "name": "Campbell, California",
         "country": "United States",
         "state": "California"
       }

@@ -1,0 +1,42 @@
+{
+  "name": "Hooded Merganser",
+  "category": "Birds",
+  "group": "Waterbirds",
+  "cover": "20261205-DSC08864.jpg",
+  "description": "The Hooded Merganser is a small diving duck with a thin bill and a crest that can dramatically change the shape of its head. Adult males display a bold white patch within a black crest, while females have warm cinnamon-brown crests. These ducks frequent ponds and rivers, diving to catch fish, crayfish, and aquatic insects. Their narrow, serrated bills help grip slippery prey. A resting bird can appear quite different from one with its crest fully raised, making posture an important clue when watching them.",
+  "references": [
+    {
+      "title": "Cornell Lab of Ornithology: All About Birds",
+      "url": "https://www.allaboutbirds.org/guide/Hooded_Merganser/overview"
+    }
+  ],
+  "photos": {
+    "20261205-DSC08864.jpg": {
+      "caption": "Swimming with crest raised",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09413.jpg": {
+      "caption": "Swimming near Common Mergansers",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09417.jpg": {
+      "caption": "Stretching wings among other waterbirds",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Common Goldeneye",
+  "category": "Birds",
+  "group": "Waterbirds",
+  "cover": "20261205-DSC08994.jpg",
+  "description": "The Common Goldeneye is a diving duck with a large, angular head and a bright yellow eye. Adult males have a dark, glossy head, a round white cheek patch, and a striking black-and-white body. Females have brown heads and gray bodies. They dive for aquatic invertebrates and fish, often surfacing some distance from where they disappeared. In winter they gather on lakes, rivers, and sheltered coastal waters. Breeding birds use tree cavities in northern forests, sometimes occupying suitable nest boxes.",
+  "references": [
+    {
+      "title": "Cornell Lab of Ornithology: All About Birds",
+      "url": "https://www.allaboutbirds.org/guide/Common_Goldeneye/overview"
+    }
+  ],
+  "photos": {
+    "20261205-DSC08980.jpg": {
+      "caption": "Male · wings spread",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC08990.jpg": {
+      "caption": "Male · swimming toward the camera",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC08994.jpg": {
+      "caption": "Male · swimming in profile",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    }
+  }
+}

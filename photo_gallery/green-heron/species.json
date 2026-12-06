@@ -1,0 +1,42 @@
+{
+  "name": "Green Heron",
+  "category": "Birds",
+  "group": "Waterbirds",
+  "cover": "20261205-DSC09250.jpg",
+  "description": "The Green Heron is a small, stocky heron that often watches the water from a sheltered bank or low perch. Good light reveals its dark green back, chestnut neck, and pointed bill. Its neck can stretch surprisingly far when it strikes at a fish. Rather than standing prominently in open wetlands, it often stays near cover, where patience helps reveal it among branches and reeds. Green Herons sometimes drop insects or other small objects onto the surface as bait to attract fish.",
+  "references": [
+    {
+      "title": "Cornell Lab of Ornithology: All About Birds",
+      "url": "https://www.allaboutbirds.org/guide/Green_Heron/overview"
+    }
+  ],
+  "photos": {
+    "20261205-DSC09250.jpg": {
+      "caption": "Watching the shallows",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09252.jpg": {
+      "caption": "Standing with a reflection",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09258.jpg": {
+      "caption": "Poised at the water’s edge",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    }
+  }
+}

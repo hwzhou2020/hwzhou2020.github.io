@@ -1,0 +1,108 @@
+{
+  "name": "Wilson's Snipe",
+  "category": "Birds",
+  "group": "Shorebirds & Gulls",
+  "cover": "20261205-DSC09084.jpg",
+  "description": "Wilson’s Snipe is a stocky shorebird with a remarkably long bill and intricate brown, buff, and dark markings. Stripes along the head and back help it blend into marsh vegetation, while the bill probes soft ground for small invertebrates. It can be difficult to spot until movement reveals it among wet grasses or shallow water. When flushed, it often escapes in fast, erratic flight. During breeding displays, air passing over specialized tail feathers produces its distinctive winnowing sound.",
+  "references": [
+    {
+      "title": "Cornell Lab of Ornithology: All About Birds",
+      "url": "https://www.allaboutbirds.org/guide/Wilsons_Snipe/overview"
+    }
+  ],
+  "photos": {
+    "20261205-DSC09190.jpg": {
+      "caption": "Feeding with head underwater",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      },
+      "identification": {
+        "note": "Moved from Spotted Sandpiper after visual review: strongly striped crown and back, mottled flanks, stocky body, matching the Wilson’s Snipe sequence."
+      }
+    },
+    "20261205-DSC09010.jpg": {
+      "caption": "Probing the shallows",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09029.jpg": {
+      "caption": "Foraging among stones",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09084.jpg": {
+      "caption": "Wading · side profile",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09093.jpg": {
+      "caption": "Probing beneath the surface",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09099.jpg": {
+      "caption": "Foraging beside a stone",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09106.jpg": {
+      "caption": "Head lowered to feed",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09147.jpg": {
+      "caption": "Feeding with head submerged",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09153.jpg": {
+      "caption": "Probing with a reflection",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09283.jpg": {
+      "caption": "Foraging near the bank",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    }
+  }
+}

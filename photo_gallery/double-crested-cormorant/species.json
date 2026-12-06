@@ -150,6 +150,24 @@
         ],
         "precision": "broad outing location; no GPS coordinates"
       }
+    },
+    "20261205-DSC09334.jpg": {
+      "caption": "Swimming toward the camera",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09351.jpg": {
+      "caption": "Swimming · side profile",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
     }
   }
 }

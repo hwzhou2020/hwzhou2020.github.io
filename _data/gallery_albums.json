@@ -1505,6 +1505,146 @@
     "url": "/wildlife-gallery/belted-kingsfisher/",
     "photos": [
       {
+        "filename": "20261205-DSC08827.jpg",
+        "path": "/photo_gallery/belted-kingsfisher/20261205-DSC08827.jpg",
+        "thumbnail": "/assets/images/wildlife/belted-kingsfisher/51757cfad14ad7d2bbf6a6c5f0d8a075de601b4e.webp",
+        "width": 1825,
+        "height": 1217,
+        "caption": "Male · turning in flight",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:30:05",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 320,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/4000"
+        },
+        "counter": "belted-kingsfisher-20261205-dsc08827-jpg"
+      },
+      {
+        "filename": "20261205-DSC08828.jpg",
+        "path": "/photo_gallery/belted-kingsfisher/20261205-DSC08828.jpg",
+        "thumbnail": "/assets/images/wildlife/belted-kingsfisher/6315d345f91bdd387a6e6d70115586b32db1f321.webp",
+        "width": 2187,
+        "height": 1458,
+        "caption": "Male · in flight",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:30:05",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 320,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/4000"
+        },
+        "counter": "belted-kingsfisher-20261205-dsc08828-jpg"
+      },
+      {
+        "filename": "20261205-DSC08829.jpg",
+        "path": "/photo_gallery/belted-kingsfisher/20261205-DSC08829.jpg",
+        "thumbnail": "/assets/images/wildlife/belted-kingsfisher/ec06ed20b9e9323d83d38e924277b98034104d45.webp",
+        "width": 1684,
+        "height": 1123,
+        "caption": "Male · wings spread",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:30:05",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 320,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/4000"
+        },
+        "counter": "belted-kingsfisher-20261205-dsc08829-jpg"
+      },
+      {
+        "filename": "20261205-DSC08823.jpg",
+        "path": "/photo_gallery/belted-kingsfisher/20261205-DSC08823.jpg",
+        "thumbnail": "/assets/images/wildlife/belted-kingsfisher/40ae48e1ebfe319cf8aedec8515b7ca9d8b6585a.webp",
+        "width": 1413,
+        "height": 942,
+        "caption": "Male · banking in flight",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:29:59",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 400,
+          "focal": 385,
+          "aperture": 6.3,
+          "shutter": "1/4000"
+        },
+        "counter": "belted-kingsfisher-20261205-dsc08823-jpg"
+      },
+      {
+        "filename": "20261205-DSC08822.jpg",
+        "path": "/photo_gallery/belted-kingsfisher/20261205-DSC08822.jpg",
+        "thumbnail": "/assets/images/wildlife/belted-kingsfisher/12094717df2cb302d96ca56b2ba881b595698050.webp",
+        "width": 1615,
+        "height": 1077,
+        "caption": "Male · wings raised in flight",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:29:58",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 400,
+          "focal": 385,
+          "aperture": 6.3,
+          "shutter": "1/4000"
+        },
+        "counter": "belted-kingsfisher-20261205-dsc08822-jpg"
+      },
+      {
+        "filename": "20261205-DSC08814.jpg",
+        "path": "/photo_gallery/belted-kingsfisher/20261205-DSC08814.jpg",
+        "thumbnail": "/assets/images/wildlife/belted-kingsfisher/38c9bf65f297e91fbf5e9ca483b6265049ba1217.webp",
+        "width": 2163,
+        "height": 1442,
+        "caption": "Male · watching from a perch",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:27:58",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 400,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/4000"
+        },
+        "counter": "belted-kingsfisher-20261205-dsc08814-jpg"
+      },
+      {
+        "filename": "20261205-DSC08808.jpg",
+        "path": "/photo_gallery/belted-kingsfisher/20261205-DSC08808.jpg",
+        "thumbnail": "/assets/images/wildlife/belted-kingsfisher/a54491cd8dbfcb17685d02ce2cb541c6bca680c1.webp",
+        "width": 1721,
+        "height": 1147,
+        "caption": "Male · perched on a branch",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:27:40",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 400,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/4000"
+        },
+        "counter": "belted-kingsfisher-20261205-dsc08808-jpg"
+      },
+      {
         "filename": "20261126-DSC07985.jpg",
         "path": "/photo_gallery/belted-kingsfisher/20261126-DSC07985.jpg",
         "thumbnail": "/assets/images/wildlife/belted-kingsfisher/4ca9c40905e6e8b1bd19b35564b92a84e8558dc2.webp",
@@ -1725,11 +1865,17 @@
       },
       "counter": "belted-kingsfisher-20261119-dsc06303-jpg"
     },
-    "count": 10,
+    "count": 17,
     "locations": [
+      "Campbell, California",
       "Sunnyvale, California"
     ],
     "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Sunnyvale, California",
         "country": "United States",
@@ -1846,6 +1992,106 @@
     "slug": "black-crowned-night-heron",
     "url": "/wildlife-gallery/black-crowned-night-heron/",
     "photos": [
+      {
+        "filename": "20261205-DSC09359.jpg",
+        "path": "/photo_gallery/black-crowned-night-heron/20261205-DSC09359.jpg",
+        "thumbnail": "/assets/images/wildlife/black-crowned-night-heron/8a69d42c2d33ce59eb420653e39c14736134da70.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Perched beside a Great Egret",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:42:11",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 250,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "black-crowned-night-heron-20261205-dsc09359-jpg"
+      },
+      {
+        "filename": "20261205-DSC09276.jpg",
+        "path": "/photo_gallery/black-crowned-night-heron/20261205-DSC09276.jpg",
+        "thumbnail": "/assets/images/wildlife/black-crowned-night-heron/2e33e472cbfcb49e034817c3f2e739559ad10c6a.webp",
+        "width": 2774,
+        "height": 1849,
+        "caption": "Watching the water",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:36:06",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "black-crowned-night-heron-20261205-dsc09276-jpg"
+      },
+      {
+        "filename": "20261205-DSC09267.jpg",
+        "path": "/photo_gallery/black-crowned-night-heron/20261205-DSC09267.jpg",
+        "thumbnail": "/assets/images/wildlife/black-crowned-night-heron/0d88d0c1e3205832ffacf5912dad94f73d37afd5.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Stepping through the shallows",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:35:35",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 320,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/640"
+        },
+        "counter": "black-crowned-night-heron-20261205-dsc09267-jpg"
+      },
+      {
+        "filename": "20261205-DSC09264.jpg",
+        "path": "/photo_gallery/black-crowned-night-heron/20261205-DSC09264.jpg",
+        "thumbnail": "/assets/images/wildlife/black-crowned-night-heron/0305af51501cbebcc669e13a8b07d61aa84a9cea.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Wading through shallow water",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:35:29",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 250,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/640"
+        },
+        "counter": "black-crowned-night-heron-20261205-dsc09264-jpg"
+      },
+      {
+        "filename": "20261205-DSC09262.jpg",
+        "path": "/photo_gallery/black-crowned-night-heron/20261205-DSC09262.jpg",
+        "thumbnail": "/assets/images/wildlife/black-crowned-night-heron/79471830537bd799019dd3e02372f8d401a36ad4.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Standing with a reflection",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:35:24",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 320,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/640"
+        },
+        "counter": "black-crowned-night-heron-20261205-dsc09262-jpg"
+      },
       {
         "filename": "20261126-DSC08144.jpg",
         "path": "/photo_gallery/black-crowned-night-heron/20261126-DSC08144.jpg",
@@ -1987,13 +2233,19 @@
       },
       "counter": "night-heron-20261029-dsc03194-jpg"
     },
-    "count": 6,
+    "count": 11,
     "locations": [
+      "Campbell, California",
       "Los Angeles County Arboretum, California",
       "Maui, Hawaii",
       "Mountain View, California"
     ],
     "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Los Angeles County Arboretum, California",
         "country": "United States",
@@ -2929,6 +3181,26 @@
     "url": "/wildlife-gallery/bufflehead/",
     "photos": [
       {
+        "filename": "20261205-DSC09369.jpg",
+        "path": "/photo_gallery/bufflehead/20261205-DSC09369.jpg",
+        "thumbnail": "/assets/images/wildlife/bufflehead/abb8c9ef389330ea9594a5b6c7bfc0730b5a4c6b.webp",
+        "width": 2153,
+        "height": 1435,
+        "caption": "Male · swimming",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:43:37",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1250,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "bufflehead-20261205-dsc09369-jpg"
+      },
+      {
         "filename": "20261129-DSC08703.jpg",
         "path": "/photo_gallery/bufflehead/20261129-DSC08703.jpg",
         "thumbnail": "/assets/images/wildlife/bufflehead/7ca372173990835ac306439106b78ace220a1331.webp",
@@ -3170,30 +3442,36 @@
       }
     ],
     "cover": {
-      "filename": "20261126-DSC08275.jpg",
-      "path": "/photo_gallery/bufflehead/20261126-DSC08275.jpg",
-      "thumbnail": "/assets/images/wildlife/bufflehead/4321b9819556a27429bc70e28f9a9476faac7050.webp",
-      "width": 1200,
-      "height": 800,
-      "caption": "Male · swimming in evening light",
-      "location": "Mountain View, California",
-      "date": "2026-11-26T17:55:41",
+      "filename": "20261205-DSC09369.jpg",
+      "path": "/photo_gallery/bufflehead/20261205-DSC09369.jpg",
+      "thumbnail": "/assets/images/wildlife/bufflehead/abb8c9ef389330ea9594a5b6c7bfc0730b5a4c6b.webp",
+      "width": 2153,
+      "height": 1435,
+      "caption": "Male · swimming",
+      "location": "Campbell, California",
+      "date": "2026-12-05T16:43:37",
       "featured": false,
       "camera": {
         "model": "ILCE-7CM2",
         "lens": "FE 200-600mm F5.6-6.3 G OSS",
-        "iso": 2500,
+        "iso": 1250,
         "focal": 600,
         "aperture": 6.3,
-        "shutter": "1/500"
+        "shutter": "1/1250"
       },
-      "counter": "bufflehead-20261126-dsc08275-jpg"
+      "counter": "bufflehead-20261205-dsc09369-jpg"
     },
-    "count": 12,
+    "count": 13,
     "locations": [
+      "Campbell, California",
       "Mountain View, California"
     ],
     "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Mountain View, California",
         "country": "United States",
@@ -5559,6 +5837,114 @@
       }
     ]
   },
+  "common-goldeneye": {
+    "name": "Common Goldeneye",
+    "category": "Birds",
+    "group": "Waterbirds",
+    "scientific_name": "",
+    "description": "The Common Goldeneye is a diving duck with a large, angular head and a bright yellow eye. Adult males have a dark, glossy head, a round white cheek patch, and a striking black-and-white body. Females have brown heads and gray bodies. They dive for aquatic invertebrates and fish, often surfacing some distance from where they disappeared. In winter they gather on lakes, rivers, and sheltered coastal waters. Breeding birds use tree cavities in northern forests, sometimes occupying suitable nest boxes.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Common_Goldeneye/overview"
+      }
+    ],
+    "slug": "common-goldeneye",
+    "url": "/wildlife-gallery/common-goldeneye/",
+    "photos": [
+      {
+        "filename": "20261205-DSC08994.jpg",
+        "path": "/photo_gallery/common-goldeneye/20261205-DSC08994.jpg",
+        "thumbnail": "/assets/images/wildlife/common-goldeneye/0a4b64606d08426eb95dd2ccb6dccee31c8e7cd6.webp",
+        "width": 2317,
+        "height": 1545,
+        "caption": "Male · swimming in profile",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:02:54",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1250,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "common-goldeneye-20261205-dsc08994-jpg"
+      },
+      {
+        "filename": "20261205-DSC08990.jpg",
+        "path": "/photo_gallery/common-goldeneye/20261205-DSC08990.jpg",
+        "thumbnail": "/assets/images/wildlife/common-goldeneye/6384951743c3079ac0f03569078159fdec7bc75c.webp",
+        "width": 2190,
+        "height": 1460,
+        "caption": "Male · swimming toward the camera",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:02:48",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 800,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "common-goldeneye-20261205-dsc08990-jpg"
+      },
+      {
+        "filename": "20261205-DSC08980.jpg",
+        "path": "/photo_gallery/common-goldeneye/20261205-DSC08980.jpg",
+        "thumbnail": "/assets/images/wildlife/common-goldeneye/bb9b9f8d051552bc76ff4a04e1de5a16f5e52b84.webp",
+        "width": 2230,
+        "height": 1487,
+        "caption": "Male · wings spread",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:02:00",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 640,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "common-goldeneye-20261205-dsc08980-jpg"
+      }
+    ],
+    "cover": {
+      "filename": "20261205-DSC08994.jpg",
+      "path": "/photo_gallery/common-goldeneye/20261205-DSC08994.jpg",
+      "thumbnail": "/assets/images/wildlife/common-goldeneye/0a4b64606d08426eb95dd2ccb6dccee31c8e7cd6.webp",
+      "width": 2317,
+      "height": 1545,
+      "caption": "Male · swimming in profile",
+      "location": "Campbell, California",
+      "date": "2026-12-05T16:02:54",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 1250,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/2500"
+      },
+      "counter": "common-goldeneye-20261205-dsc08994-jpg"
+    },
+    "count": 3,
+    "locations": [
+      "Campbell, California"
+    ],
+    "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
   "common-grallinule": {
     "name": "Common Gallinule",
     "category": "Birds",
@@ -5643,6 +6029,206 @@
     "url": "/wildlife-gallery/common-merganser/",
     "photos": [
       {
+        "filename": "20261205-DSC09457.jpg",
+        "path": "/photo_gallery/common-merganser/20261205-DSC09457.jpg",
+        "thumbnail": "/assets/images/wildlife/common-merganser/b570c5e71f9b4ebec49768983e1ca12f96547be9.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Swimming with a reflection",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:50:49",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2000,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1000"
+        },
+        "counter": "common-merganser-20261205-dsc09457-jpg"
+      },
+      {
+        "filename": "20261205-DSC09451.jpg",
+        "path": "/photo_gallery/common-merganser/20261205-DSC09451.jpg",
+        "thumbnail": "/assets/images/wildlife/common-merganser/2e64d2efa29f872c3ecf0e88997d2ddf51b96956.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Swimming low in the water",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:49:59",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1000,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "common-merganser-20261205-dsc09451-jpg"
+      },
+      {
+        "filename": "20261205-DSC09440.jpg",
+        "path": "/photo_gallery/common-merganser/20261205-DSC09440.jpg",
+        "thumbnail": "/assets/images/wildlife/common-merganser/01363f62237a6d246ad6fb0b0c89d5bc9725241a.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Swimming with crest raised",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:49:43",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2000,
+          "focal": 594,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "common-merganser-20261205-dsc09440-jpg"
+      },
+      {
+        "filename": "20261205-DSC09428.jpg",
+        "path": "/photo_gallery/common-merganser/20261205-DSC09428.jpg",
+        "thumbnail": "/assets/images/wildlife/common-merganser/17d4543305b8158037053fd53e775c5d546d7366.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Swimming through golden reflections",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:48:24",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1600,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "common-merganser-20261205-dsc09428-jpg"
+      },
+      {
+        "filename": "20261205-DSC08941.jpg",
+        "path": "/photo_gallery/common-merganser/20261205-DSC08941.jpg",
+        "thumbnail": "/assets/images/wildlife/common-merganser/a18f883595d09bfd703fb23025cd955a38c7e3bf.webp",
+        "width": 2882,
+        "height": 1921,
+        "caption": "Wings raised",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:56:38",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 320,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "common-merganser-20261205-dsc08941-jpg"
+      },
+      {
+        "filename": "20261205-DSC08936.jpg",
+        "path": "/photo_gallery/common-merganser/20261205-DSC08936.jpg",
+        "thumbnail": "/assets/images/wildlife/common-merganser/198de14a7c6ecb889ae5f00457e0091e86996a16.webp",
+        "width": 2368,
+        "height": 1579,
+        "caption": "Swimming near a coot",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:56:14",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 400,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "common-merganser-20261205-dsc08936-jpg"
+      },
+      {
+        "filename": "20261205-DSC08928.jpg",
+        "path": "/photo_gallery/common-merganser/20261205-DSC08928.jpg",
+        "thumbnail": "/assets/images/wildlife/common-merganser/63940f79f1fddf25b37d1b5462b844c0ce9f5260.webp",
+        "width": 2360,
+        "height": 1573,
+        "caption": "Stretching wings above the water",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:55:43",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 320,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "common-merganser-20261205-dsc08928-jpg"
+      },
+      {
+        "filename": "20261205-DSC08904.jpg",
+        "path": "/photo_gallery/common-merganser/20261205-DSC08904.jpg",
+        "thumbnail": "/assets/images/wildlife/common-merganser/1ac098bbd836ee511ff3cb7150b940c460ba7a45.webp",
+        "width": 2532,
+        "height": 1688,
+        "caption": "Swimming · side profile",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:55:07",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 800,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "common-merganser-20261205-dsc08904-jpg"
+      },
+      {
+        "filename": "20261205-DSC08894.jpg",
+        "path": "/photo_gallery/common-merganser/20261205-DSC08894.jpg",
+        "thumbnail": "/assets/images/wildlife/common-merganser/ed579260b3d4a7176535c5cd63f30a828786b69c.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Wings spread above the water",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:55:04",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 800,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "common-merganser-20261205-dsc08894-jpg"
+      },
+      {
+        "filename": "20261205-DSC08895.jpg",
+        "path": "/photo_gallery/common-merganser/20261205-DSC08895.jpg",
+        "thumbnail": "/assets/images/wildlife/common-merganser/3aee1d94aeda62a9890b191055f1cfb0160e4686.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Flapping wings",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:55:04",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 800,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "common-merganser-20261205-dsc08895-jpg"
+      },
+      {
         "filename": "20260815-DSC01688.jpg",
         "path": "/photo_gallery/common-merganser/20260815-DSC01688.jpg",
         "thumbnail": "/assets/images/wildlife/common-merganser/e322c4efaf7bb6ee46cf7b92edb2c7e18a07366d.webp",
@@ -5664,30 +6250,36 @@
       }
     ],
     "cover": {
-      "filename": "20260815-DSC01688.jpg",
-      "path": "/photo_gallery/common-merganser/20260815-DSC01688.jpg",
-      "thumbnail": "/assets/images/wildlife/common-merganser/e322c4efaf7bb6ee46cf7b92edb2c7e18a07366d.webp",
-      "width": 1200,
-      "height": 800,
-      "caption": "Likely immature · swimming",
-      "location": "Stevens Creek area, California",
-      "date": "2026-08-15T12:48:31",
+      "filename": "20261205-DSC09457.jpg",
+      "path": "/photo_gallery/common-merganser/20261205-DSC09457.jpg",
+      "thumbnail": "/assets/images/wildlife/common-merganser/b570c5e71f9b4ebec49768983e1ca12f96547be9.webp",
+      "width": 3504,
+      "height": 2336,
+      "caption": "Swimming with a reflection",
+      "location": "Campbell, California",
+      "date": "2026-12-05T16:50:49",
       "featured": false,
       "camera": {
         "model": "ILCE-7CM2",
         "lens": "FE 200-600mm F5.6-6.3 G OSS",
-        "iso": 400,
+        "iso": 2000,
         "focal": 600,
         "aperture": 6.3,
-        "shutter": "1/2000"
+        "shutter": "1/1000"
       },
-      "counter": "common-merganser-20260815-dsc01688-jpg"
+      "counter": "common-merganser-20261205-dsc09457-jpg"
     },
-    "count": 1,
+    "count": 11,
     "locations": [
+      "Campbell, California",
       "Stevens Creek area, California"
     ],
     "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Stevens Creek area, California",
         "country": "United States",
@@ -6389,6 +6981,46 @@
     "url": "/wildlife-gallery/double-crested-cormorant/",
     "photos": [
       {
+        "filename": "20261205-DSC09351.jpg",
+        "path": "/photo_gallery/double-crested-cormorant/20261205-DSC09351.jpg",
+        "thumbnail": "/assets/images/wildlife/double-crested-cormorant/f050144b48bf5df84e9add9ff99b636e5c9fdeb8.webp",
+        "width": 3161,
+        "height": 2107,
+        "caption": "Swimming · side profile",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:41:35",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "double-crested-cormorant-20261205-dsc09351-jpg"
+      },
+      {
+        "filename": "20261205-DSC09334.jpg",
+        "path": "/photo_gallery/double-crested-cormorant/20261205-DSC09334.jpg",
+        "thumbnail": "/assets/images/wildlife/double-crested-cormorant/6f3a532f3ddcd0bb2f5de76a44850a0f5de148ae.webp",
+        "width": 2418,
+        "height": 1612,
+        "caption": "Swimming toward the camera",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:41:16",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "double-crested-cormorant-20261205-dsc09334-jpg"
+      },
+      {
         "filename": "20261119-DSC06355.jpg",
         "path": "/photo_gallery/double-crested-cormorant/20261119-DSC06355.jpg",
         "thumbnail": "/assets/images/wildlife/double-crested-cormorant/500931c019b74a502f151432f9007ae7ccc35257.webp",
@@ -6609,13 +7241,19 @@
       },
       "counter": "double-crested-cormorant-20260408-dsc00881-jpg"
     },
-    "count": 10,
+    "count": 12,
     "locations": [
+      "Campbell, California",
       "Channel Islands, California",
       "Orange County, California",
       "Sunnyvale, California"
     ],
     "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Channel Islands, California",
         "country": "United States",
@@ -7755,6 +8393,226 @@
     "url": "/wildlife-gallery/great-egret/",
     "photos": [
       {
+        "filename": "20261205-DSC09322.jpg",
+        "path": "/photo_gallery/great-egret/20261205-DSC09322.jpg",
+        "thumbnail": "/assets/images/wildlife/great-egret/ed73eed6d81a806b6fa01d1751b5fcaad8e81a71.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Neck extended",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:40:11",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "great-egret-20261205-dsc09322-jpg"
+      },
+      {
+        "filename": "20261205-DSC09316.jpg",
+        "path": "/photo_gallery/great-egret/20261205-DSC09316.jpg",
+        "thumbnail": "/assets/images/wildlife/great-egret/ffe5b770c9d64c0f3a86697aef3c0872daefdfc0.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Turning on the bank",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:40:10",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "great-egret-20261205-dsc09316-jpg"
+      },
+      {
+        "filename": "20261205-DSC09319.jpg",
+        "path": "/photo_gallery/great-egret/20261205-DSC09319.jpg",
+        "thumbnail": "/assets/images/wildlife/great-egret/f29ceee92a212e262ee1ad352a59c016bf5c5dc4.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Watching from the bank",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:40:10",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "great-egret-20261205-dsc09319-jpg"
+      },
+      {
+        "filename": "20261205-DSC09313.jpg",
+        "path": "/photo_gallery/great-egret/20261205-DSC09313.jpg",
+        "thumbnail": "/assets/images/wildlife/great-egret/b9eb1802e461070fa4b0482576c95164182aafb8.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Standing at the water’s edge",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:40:09",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "great-egret-20261205-dsc09313-jpg"
+      },
+      {
+        "filename": "20261205-DSC09306.jpg",
+        "path": "/photo_gallery/great-egret/20261205-DSC09306.jpg",
+        "thumbnail": "/assets/images/wildlife/great-egret/d29405974bddd3f424c9013884dff78a267877dd.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Leaning forward",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:40:08",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "great-egret-20261205-dsc09306-jpg"
+      },
+      {
+        "filename": "20261205-DSC09308.jpg",
+        "path": "/photo_gallery/great-egret/20261205-DSC09308.jpg",
+        "thumbnail": "/assets/images/wildlife/great-egret/d6f40bdd8c3c449abf865196f98caa21151fd1fc.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Crouching near the water",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:40:08",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "great-egret-20261205-dsc09308-jpg"
+      },
+      {
+        "filename": "20261205-DSC09310.jpg",
+        "path": "/photo_gallery/great-egret/20261205-DSC09310.jpg",
+        "thumbnail": "/assets/images/wildlife/great-egret/a0fcdf431af9927b4c6ce29c2abf08d740b5fc67.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Bill partly open",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:40:08",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "great-egret-20261205-dsc09310-jpg"
+      },
+      {
+        "filename": "20261205-DSC09303.jpg",
+        "path": "/photo_gallery/great-egret/20261205-DSC09303.jpg",
+        "thumbnail": "/assets/images/wildlife/great-egret/c8323c4ab127d44589a3f1be35a81ba60c881c14.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Watching the shoreline",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:40:06",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "great-egret-20261205-dsc09303-jpg"
+      },
+      {
+        "filename": "20261205-DSC09300.jpg",
+        "path": "/photo_gallery/great-egret/20261205-DSC09300.jpg",
+        "thumbnail": "/assets/images/wildlife/great-egret/6dc292c2afe38f076eb3731d737c268e3bb8bd55.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Bill open · side view",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:40:03",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "great-egret-20261205-dsc09300-jpg"
+      },
+      {
+        "filename": "20261205-DSC09295.jpg",
+        "path": "/photo_gallery/great-egret/20261205-DSC09295.jpg",
+        "thumbnail": "/assets/images/wildlife/great-egret/6cd955b22aa4eb9847e8ad5c35f108a1b5926c50.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Standing on the bank",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:40:00",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "great-egret-20261205-dsc09295-jpg"
+      },
+      {
+        "filename": "20261205-DSC09292.jpg",
+        "path": "/photo_gallery/great-egret/20261205-DSC09292.jpg",
+        "thumbnail": "/assets/images/wildlife/great-egret/8ff592eef2c7a03fcacb8d9644883316201b8cf1.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Bill open beside the shoreline",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:39:59",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "great-egret-20261205-dsc09292-jpg"
+      },
+      {
         "filename": "20261120-DSC06665.jpg",
         "path": "/photo_gallery/great-egret/20261120-DSC06665.jpg",
         "thumbnail": "/assets/images/wildlife/great-egret/407bb5bbe0ef88599498c64ca2e6e793b315edea.webp",
@@ -7895,12 +8753,18 @@
       },
       "counter": "great-egret-20260415-dsc02269-jpg"
     },
-    "count": 6,
+    "count": 17,
     "locations": [
+      "Campbell, California",
       "Orange County, California",
       "Sunnyvale, California"
     ],
     "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Orange County, California",
         "country": "United States",
@@ -8631,6 +9495,114 @@
       }
     ]
   },
+  "green-heron": {
+    "name": "Green Heron",
+    "category": "Birds",
+    "group": "Waterbirds",
+    "scientific_name": "",
+    "description": "The Green Heron is a small, stocky heron that often watches the water from a sheltered bank or low perch. Good light reveals its dark green back, chestnut neck, and pointed bill. Its neck can stretch surprisingly far when it strikes at a fish. Rather than standing prominently in open wetlands, it often stays near cover, where patience helps reveal it among branches and reeds. Green Herons sometimes drop insects or other small objects onto the surface as bait to attract fish.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Green_Heron/overview"
+      }
+    ],
+    "slug": "green-heron",
+    "url": "/wildlife-gallery/green-heron/",
+    "photos": [
+      {
+        "filename": "20261205-DSC09258.jpg",
+        "path": "/photo_gallery/green-heron/20261205-DSC09258.jpg",
+        "thumbnail": "/assets/images/wildlife/green-heron/1f0f2b8c79eae6802b68af56d2827332be1b77ef.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Poised at the water’s edge",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:32:50",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1000,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/640"
+        },
+        "counter": "green-heron-20261205-dsc09258-jpg"
+      },
+      {
+        "filename": "20261205-DSC09252.jpg",
+        "path": "/photo_gallery/green-heron/20261205-DSC09252.jpg",
+        "thumbnail": "/assets/images/wildlife/green-heron/46542887d3eed5f30509ed483396d76e538c7960.webp",
+        "width": 3031,
+        "height": 2021,
+        "caption": "Standing with a reflection",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:32:26",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1000,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/640"
+        },
+        "counter": "green-heron-20261205-dsc09252-jpg"
+      },
+      {
+        "filename": "20261205-DSC09250.jpg",
+        "path": "/photo_gallery/green-heron/20261205-DSC09250.jpg",
+        "thumbnail": "/assets/images/wildlife/green-heron/45a466728a63d0e1271da0699a2e9d8b7cbab303.webp",
+        "width": 1827,
+        "height": 1218,
+        "caption": "Watching the shallows",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:32:23",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1000,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/640"
+        },
+        "counter": "green-heron-20261205-dsc09250-jpg"
+      }
+    ],
+    "cover": {
+      "filename": "20261205-DSC09250.jpg",
+      "path": "/photo_gallery/green-heron/20261205-DSC09250.jpg",
+      "thumbnail": "/assets/images/wildlife/green-heron/45a466728a63d0e1271da0699a2e9d8b7cbab303.webp",
+      "width": 1827,
+      "height": 1218,
+      "caption": "Watching the shallows",
+      "location": "Campbell, California",
+      "date": "2026-12-05T16:32:23",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 1000,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/640"
+      },
+      "counter": "green-heron-20261205-dsc09250-jpg"
+    },
+    "count": 3,
+    "locations": [
+      "Campbell, California"
+    ],
+    "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
   "green-sea-turtle": {
     "name": "Green Sea Turtle",
     "category": "Reptiles",
@@ -9314,6 +10286,114 @@
     "location_details": [
       {
         "name": "Pescadero area, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  "hooded-merganser": {
+    "name": "Hooded Merganser",
+    "category": "Birds",
+    "group": "Waterbirds",
+    "scientific_name": "",
+    "description": "The Hooded Merganser is a small diving duck with a thin bill and a crest that can dramatically change the shape of its head. Adult males display a bold white patch within a black crest, while females have warm cinnamon-brown crests. These ducks frequent ponds and rivers, diving to catch fish, crayfish, and aquatic insects. Their narrow, serrated bills help grip slippery prey. A resting bird can appear quite different from one with its crest fully raised, making posture an important clue when watching them.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Hooded_Merganser/overview"
+      }
+    ],
+    "slug": "hooded-merganser",
+    "url": "/wildlife-gallery/hooded-merganser/",
+    "photos": [
+      {
+        "filename": "20261205-DSC09417.jpg",
+        "path": "/photo_gallery/hooded-merganser/20261205-DSC09417.jpg",
+        "thumbnail": "/assets/images/wildlife/hooded-merganser/87810bd30d8ba50642fc07dc97b015bcf9e7be1e.webp",
+        "width": 2542,
+        "height": 1695,
+        "caption": "Stretching wings among other waterbirds",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:47:40",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1600,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "hooded-merganser-20261205-dsc09417-jpg"
+      },
+      {
+        "filename": "20261205-DSC09413.jpg",
+        "path": "/photo_gallery/hooded-merganser/20261205-DSC09413.jpg",
+        "thumbnail": "/assets/images/wildlife/hooded-merganser/7a5f6ea44c323ca14b7411e7620bb9be3de0c068.webp",
+        "width": 2880,
+        "height": 1920,
+        "caption": "Swimming near Common Mergansers",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:47:33",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2000,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "hooded-merganser-20261205-dsc09413-jpg"
+      },
+      {
+        "filename": "20261205-DSC08864.jpg",
+        "path": "/photo_gallery/hooded-merganser/20261205-DSC08864.jpg",
+        "thumbnail": "/assets/images/wildlife/hooded-merganser/d3a4823f67fc1c99f972ac67222699cd5091a438.webp",
+        "width": 1241,
+        "height": 827,
+        "caption": "Swimming with crest raised",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:52:43",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 2500,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "hooded-merganser-20261205-dsc08864-jpg"
+      }
+    ],
+    "cover": {
+      "filename": "20261205-DSC08864.jpg",
+      "path": "/photo_gallery/hooded-merganser/20261205-DSC08864.jpg",
+      "thumbnail": "/assets/images/wildlife/hooded-merganser/d3a4823f67fc1c99f972ac67222699cd5091a438.webp",
+      "width": 1241,
+      "height": 827,
+      "caption": "Swimming with crest raised",
+      "location": "Campbell, California",
+      "date": "2026-12-05T15:52:43",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 2500,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/2500"
+      },
+      "counter": "hooded-merganser-20261205-dsc08864-jpg"
+    },
+    "count": 3,
+    "locations": [
+      "Campbell, California"
+    ],
+    "location_details": [
+      {
+        "name": "Campbell, California",
         "country": "United States",
         "state": "California"
       }
@@ -13287,6 +14367,26 @@
     "url": "/wildlife-gallery/pied-billed-grebe/",
     "photos": [
       {
+        "filename": "20261205-DSC08878.jpg",
+        "path": "/photo_gallery/pied-billed-grebe/20261205-DSC08878.jpg",
+        "thumbnail": "/assets/images/wildlife/pied-billed-grebe/00de84f76246c6fa3e1388e8ff2ba60caf3e12dc.webp",
+        "width": 2402,
+        "height": 1601,
+        "caption": "Two birds swimming together",
+        "location": "Campbell, California",
+        "date": "2026-12-05T15:53:49",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 640,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "pied-billed-grebe-20261205-dsc08878-jpg"
+      },
+      {
         "filename": "20261129-DSC08646.jpg",
         "path": "/photo_gallery/pied-billed-grebe/20261129-DSC08646.jpg",
         "thumbnail": "/assets/images/wildlife/pied-billed-grebe/ca29d757cabb9b882864a896b91d40f357a2a0ff.webp",
@@ -13387,12 +14487,18 @@
       },
       "counter": "pied-billed-grebe-20261120-dsc06631-jpg"
     },
-    "count": 4,
+    "count": 5,
     "locations": [
+      "Campbell, California",
       "Mountain View, California",
       "Sunnyvale, California"
     ],
     "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Mountain View, California",
         "country": "United States",
@@ -16110,6 +17216,94 @@
         "name": "Maui, Hawaii",
         "country": "United States",
         "state": "Hawaii"
+      }
+    ]
+  },
+  "spotted-sandpiper": {
+    "name": "Spotted Sandpiper",
+    "category": "Birds",
+    "group": "Shorebirds & Gulls",
+    "scientific_name": "",
+    "description": "The Spotted Sandpiper is a small shorebird often recognized by its persistent tail-bobbing as it walks along the water’s edge. Breeding birds have dark spots across white underparts, but these markings disappear in nonbreeding plumage. A white patch curves upward in front of the folded wing, offering a useful clue throughout the year. It searches shorelines for small animals, moving quickly and sometimes darting toward prey. Its fluttering flight and habit of appearing alone or in small groups make it distinctive among shorebirds.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Spotted_Sandpiper/overview"
+      }
+    ],
+    "slug": "spotted-sandpiper",
+    "url": "/wildlife-gallery/spotted-sandpiper/",
+    "photos": [
+      {
+        "filename": "20261205-DSC09216.jpg",
+        "path": "/photo_gallery/spotted-sandpiper/20261205-DSC09216.jpg",
+        "thumbnail": "/assets/images/wildlife/spotted-sandpiper/3b85798c25e19eb302b7df7b9b48f42d1d237f49.webp",
+        "width": 2074,
+        "height": 1383,
+        "caption": "Wading · nonbreeding plumage",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:24:37",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1600,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/3200"
+        },
+        "counter": "spotted-sandpiper-20261205-dsc09216-jpg"
+      },
+      {
+        "filename": "20261205-DSC09218.jpg",
+        "path": "/photo_gallery/spotted-sandpiper/20261205-DSC09218.jpg",
+        "thumbnail": "/assets/images/wildlife/spotted-sandpiper/f6019d2c2b51281fb4a922b16a1f29076d195fb1.webp",
+        "width": 1860,
+        "height": 1240,
+        "caption": "Wading with a reflection",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:24:37",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1600,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/3200"
+        },
+        "counter": "spotted-sandpiper-20261205-dsc09218-jpg"
+      }
+    ],
+    "cover": {
+      "filename": "20261205-DSC09218.jpg",
+      "path": "/photo_gallery/spotted-sandpiper/20261205-DSC09218.jpg",
+      "thumbnail": "/assets/images/wildlife/spotted-sandpiper/f6019d2c2b51281fb4a922b16a1f29076d195fb1.webp",
+      "width": 1860,
+      "height": 1240,
+      "caption": "Wading with a reflection",
+      "location": "Campbell, California",
+      "date": "2026-12-05T16:24:37",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 1600,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/3200"
+      },
+      "counter": "spotted-sandpiper-20261205-dsc09218-jpg"
+    },
+    "count": 2,
+    "locations": [
+      "Campbell, California"
+    ],
+    "location_details": [
+      {
+        "name": "Campbell, California",
+        "country": "United States",
+        "state": "California"
       }
     ]
   },
@@ -19248,6 +20442,254 @@
       },
       {
         "name": "Orange County, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  "wilson-s-snipe": {
+    "name": "Wilson's Snipe",
+    "category": "Birds",
+    "group": "Shorebirds & Gulls",
+    "scientific_name": "",
+    "description": "Wilson’s Snipe is a stocky shorebird with a remarkably long bill and intricate brown, buff, and dark markings. Stripes along the head and back help it blend into marsh vegetation, while the bill probes soft ground for small invertebrates. It can be difficult to spot until movement reveals it among wet grasses or shallow water. When flushed, it often escapes in fast, erratic flight. During breeding displays, air passing over specialized tail feathers produces its distinctive winnowing sound.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Wilsons_Snipe/overview"
+      }
+    ],
+    "slug": "wilson-s-snipe",
+    "url": "/wildlife-gallery/wilson-s-snipe/",
+    "photos": [
+      {
+        "filename": "20261205-DSC09283.jpg",
+        "path": "/photo_gallery/wilson-s-snipe/20261205-DSC09283.jpg",
+        "thumbnail": "/assets/images/wildlife/wilson-s-snipe/a59d1dbb68276ed8bbdba8505e7826480e56fecb.webp",
+        "width": 2760,
+        "height": 1840,
+        "caption": "Foraging near the bank",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:38:00",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 640,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/1250"
+        },
+        "counter": "wilson-s-snipe-20261205-dsc09283-jpg"
+      },
+      {
+        "filename": "20261205-DSC09190.jpg",
+        "path": "/photo_gallery/wilson-s-snipe/20261205-DSC09190.jpg",
+        "thumbnail": "/assets/images/wildlife/wilson-s-snipe/3f8b583b40683d4a9a230436dd8cc10b542241cf.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Feeding with head underwater",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:17:39",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1600,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/4000"
+        },
+        "counter": "wilson-s-snipe-20261205-dsc09190-jpg"
+      },
+      {
+        "filename": "20261205-DSC09153.jpg",
+        "path": "/photo_gallery/wilson-s-snipe/20261205-DSC09153.jpg",
+        "thumbnail": "/assets/images/wildlife/wilson-s-snipe/62bccc585695e58437b73bd591f55d11622e69b7.webp",
+        "width": 3215,
+        "height": 2143,
+        "caption": "Probing with a reflection",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:14:29",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1250,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/4000"
+        },
+        "counter": "wilson-s-snipe-20261205-dsc09153-jpg"
+      },
+      {
+        "filename": "20261205-DSC09147.jpg",
+        "path": "/photo_gallery/wilson-s-snipe/20261205-DSC09147.jpg",
+        "thumbnail": "/assets/images/wildlife/wilson-s-snipe/f7388f57a97da87c9bfd34f502fa7d5c4b3cb794.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Feeding with head submerged",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:12:54",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1600,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/4000"
+        },
+        "counter": "wilson-s-snipe-20261205-dsc09147-jpg"
+      },
+      {
+        "filename": "20261205-DSC09106.jpg",
+        "path": "/photo_gallery/wilson-s-snipe/20261205-DSC09106.jpg",
+        "thumbnail": "/assets/images/wildlife/wilson-s-snipe/4e8bac4a3dfe9f98fd2cb1177eb5c6224ab471cc.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Head lowered to feed",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:11:15",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1600,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/4000"
+        },
+        "counter": "wilson-s-snipe-20261205-dsc09106-jpg"
+      },
+      {
+        "filename": "20261205-DSC09099.jpg",
+        "path": "/photo_gallery/wilson-s-snipe/20261205-DSC09099.jpg",
+        "thumbnail": "/assets/images/wildlife/wilson-s-snipe/9a1b0f9994452490898cf8e112dba50cfdb91603.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Foraging beside a stone",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:11:08",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1600,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/4000"
+        },
+        "counter": "wilson-s-snipe-20261205-dsc09099-jpg"
+      },
+      {
+        "filename": "20261205-DSC09093.jpg",
+        "path": "/photo_gallery/wilson-s-snipe/20261205-DSC09093.jpg",
+        "thumbnail": "/assets/images/wildlife/wilson-s-snipe/85aeeb05062a76a55bf53228f4e644dc5298c74b.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Probing beneath the surface",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:11:00",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1600,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/4000"
+        },
+        "counter": "wilson-s-snipe-20261205-dsc09093-jpg"
+      },
+      {
+        "filename": "20261205-DSC09084.jpg",
+        "path": "/photo_gallery/wilson-s-snipe/20261205-DSC09084.jpg",
+        "thumbnail": "/assets/images/wildlife/wilson-s-snipe/f56ba812191e8286b6e4e671ef8d15310e2536ad.webp",
+        "width": 2595,
+        "height": 1730,
+        "caption": "Wading · side profile",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:10:55",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1250,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/4000"
+        },
+        "counter": "wilson-s-snipe-20261205-dsc09084-jpg"
+      },
+      {
+        "filename": "20261205-DSC09029.jpg",
+        "path": "/photo_gallery/wilson-s-snipe/20261205-DSC09029.jpg",
+        "thumbnail": "/assets/images/wildlife/wilson-s-snipe/be5beb25bb7dccfc3b89322213fccbe0edd9353b.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Foraging among stones",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:08:33",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1250,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "wilson-s-snipe-20261205-dsc09029-jpg"
+      },
+      {
+        "filename": "20261205-DSC09010.jpg",
+        "path": "/photo_gallery/wilson-s-snipe/20261205-DSC09010.jpg",
+        "thumbnail": "/assets/images/wildlife/wilson-s-snipe/51344dc8ff1dbe75d2734ac281b1378d55b53e63.webp",
+        "width": 3504,
+        "height": 2336,
+        "caption": "Probing the shallows",
+        "location": "Campbell, California",
+        "date": "2026-12-05T16:08:08",
+        "featured": false,
+        "camera": {
+          "model": "ILCE-7CM2",
+          "lens": "FE 200-600mm F5.6-6.3 G OSS",
+          "iso": 1250,
+          "focal": 600,
+          "aperture": 6.3,
+          "shutter": "1/2500"
+        },
+        "counter": "wilson-s-snipe-20261205-dsc09010-jpg"
+      }
+    ],
+    "cover": {
+      "filename": "20261205-DSC09084.jpg",
+      "path": "/photo_gallery/wilson-s-snipe/20261205-DSC09084.jpg",
+      "thumbnail": "/assets/images/wildlife/wilson-s-snipe/f56ba812191e8286b6e4e671ef8d15310e2536ad.webp",
+      "width": 2595,
+      "height": 1730,
+      "caption": "Wading · side profile",
+      "location": "Campbell, California",
+      "date": "2026-12-05T16:10:55",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 1250,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/4000"
+      },
+      "counter": "wilson-s-snipe-20261205-dsc09084-jpg"
+    },
+    "count": 10,
+    "locations": [
+      "Campbell, California"
+    ],
+    "location_details": [
+      {
+        "name": "Campbell, California",
         "country": "United States",
         "state": "California"
       }

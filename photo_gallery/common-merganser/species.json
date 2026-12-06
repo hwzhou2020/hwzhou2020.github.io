@@ -9,7 +9,7 @@
       "url": "https://www.allaboutbirds.org/guide/Common_Merganser/overview"
     }
   ],
-  "cover": "20260815-DSC01688.jpg",
+  "cover": "20261205-DSC09457.jpg",
   "photos": {
     "20260815-DSC01688.jpg": {
       "caption": "Likely immature · swimming",
@@ -30,6 +30,96 @@
           "DSC01688.ARW"
         ],
         "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261205-DSC08894.jpg": {
+      "caption": "Wings spread above the water",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC08895.jpg": {
+      "caption": "Flapping wings",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC08904.jpg": {
+      "caption": "Swimming · side profile",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC08928.jpg": {
+      "caption": "Stretching wings above the water",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC08936.jpg": {
+      "caption": "Swimming near a coot",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC08941.jpg": {
+      "caption": "Wings raised",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09428.jpg": {
+      "caption": "Swimming through golden reflections",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09440.jpg": {
+      "caption": "Swimming with crest raised",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09451.jpg": {
+      "caption": "Swimming low in the water",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09457.jpg": {
+      "caption": "Swimming with a reflection",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
       }
     }
   }

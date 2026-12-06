@@ -40,6 +40,15 @@
     },
     "20261129-DSC08646.jpg": {
       "caption": "Floating with a reflection"
+    },
+    "20261205-DSC08878.jpg": {
+      "caption": "Two birds swimming together",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
     }
   }
 }

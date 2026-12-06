@@ -1,0 +1,33 @@
+{
+  "name": "Spotted Sandpiper",
+  "category": "Birds",
+  "group": "Shorebirds & Gulls",
+  "cover": "20261205-DSC09218.jpg",
+  "description": "The Spotted Sandpiper is a small shorebird often recognized by its persistent tail-bobbing as it walks along the water’s edge. Breeding birds have dark spots across white underparts, but these markings disappear in nonbreeding plumage. A white patch curves upward in front of the folded wing, offering a useful clue throughout the year. It searches shorelines for small animals, moving quickly and sometimes darting toward prey. Its fluttering flight and habit of appearing alone or in small groups make it distinctive among shorebirds.",
+  "references": [
+    {
+      "title": "Cornell Lab of Ornithology: All About Birds",
+      "url": "https://www.allaboutbirds.org/guide/Spotted_Sandpiper/overview"
+    }
+  ],
+  "photos": {
+    "20261205-DSC09216.jpg": {
+      "caption": "Wading · nonbreeding plumage",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    },
+    "20261205-DSC09218.jpg": {
+      "caption": "Wading with a reflection",
+      "location": "Campbell, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-05",
+        "precision": "city"
+      }
+    }
+  }
+}
