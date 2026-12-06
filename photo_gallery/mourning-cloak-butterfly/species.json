@@ -1,0 +1,23 @@
+{
+  "name": "Mourning Cloak Butterfly",
+  "category": "Insects",
+  "cover": "20260322-DSC09185.jpg",
+  "description": "The Mourning Cloak is a large butterfly with deep maroon wings bordered by pale yellow and a row of blue spots. Its dark underside helps it disappear against bark when the wings are folded. Adults feed mainly on tree sap and fermenting fruit, visiting flowers less often than many other butterflies. They can survive winter as adults and reappear on warm days, making them among the first butterflies seen in spring. Caterpillars feed together on the leaves of trees such as willows and elms.",
+  "references": [
+    {
+      "title": "Butterflies and Moths of North America",
+      "url": "https://www.butterfliesandmoths.org/species/Nymphalis-antiopa"
+    }
+  ],
+  "photos": {
+    "20260322-DSC09185.jpg": {
+      "caption": "Wings spread on a leaf",
+      "location": "Descanso Gardens, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-03-22",
+        "precision": "garden"
+      }
+    }
+  }
+}

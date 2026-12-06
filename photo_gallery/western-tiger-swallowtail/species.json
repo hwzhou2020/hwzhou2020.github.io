@@ -1,0 +1,32 @@
+{
+  "name": "Western Tiger Swallowtail",
+  "category": "Insects",
+  "cover": "20260322-DSC08877.jpg",
+  "description": "The Western Tiger Swallowtail is a large yellow butterfly patterned with bold black stripes and long tails on the hindwings. It occurs across western North America in wooded areas, parks, gardens, and streamside habitats. Adults visit a wide variety of flowers for nectar, often showing their striking wing pattern as they feed. Caterpillars eat the leaves of trees including willows, cottonwoods, cherries, and ashes. Females place eggs individually on host leaves, and the species passes winter in the chrysalis stage.",
+  "references": [
+    {
+      "title": "Butterflies and Moths of North America",
+      "url": "https://www.butterfliesandmoths.org/species/Papilio-rutulus"
+    }
+  ],
+  "photos": {
+    "20260322-DSC08875.jpg": {
+      "caption": "On white blossoms · wings partly raised",
+      "location": "Descanso Gardens, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-03-22",
+        "precision": "garden"
+      }
+    },
+    "20260322-DSC08877.jpg": {
+      "caption": "On white blossoms · wings spread",
+      "location": "Descanso Gardens, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-03-22",
+        "precision": "garden"
+      }
+    }
+  }
+}

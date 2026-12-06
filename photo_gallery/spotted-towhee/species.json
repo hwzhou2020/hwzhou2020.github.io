@@ -38,6 +38,15 @@
         ],
         "precision": "broad outing location; no GPS coordinates"
       }
+    },
+    "20260322-DSC09039.jpg": {
+      "caption": "Foraging among fallen leaves",
+      "location": "Descanso Gardens, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-03-22",
+        "precision": "garden"
+      }
     }
   }
 }
