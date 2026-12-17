@@ -352,7 +352,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3" style="font-family: 'Font', Calibri;">
       <a style="text-decoration: none;">
-        <span style="color: #B2533E;">Nature Communications</span>
+        <span style="color: #B2533E;">Nature Communications, 2025</span>
         &nbsp; &nbsp;
       </a>
       <a href="/publications/AFP.txt" style="text-decoration: none;">
@@ -422,7 +422,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
   </div>
   <div class="publication-details">
     <font size="4">
-      <a href="https://www.semanticscholar.org/paper/Recover-Biological-Structure-from-Sparse-View-with-He-Zhou/8ec36ca416598ee6677224eacfb005600db72375" 
+      <a href="https://openaccess.thecvf.com/content/ICCV2025/html/He_Recover_Biological_Structure_from_Sparse-View_Diffraction_Images_with_Neural_Volumetric_ICCV_2025_paper.html" 
       style="text-decoration: none;">
         <span style="color: #191717;">
           <strong>
@@ -434,7 +434,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3">
       <span style="color: #A4907C;">
-        Renzhi He, <span style="color: #213555;"><strong>Haowen Zhou,</strong></span> Yi Xue
+        Renzhi He, <span style="color: #213555;"><strong>Haowen Zhou,</strong></span> Yubei Chen, Yi Xue
       </span>
     </font>
     <br>
@@ -577,7 +577,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3">
       <span style="color: gray;">
-        We show that a well-trained DNN model trained on one batch of histological slides failed to generalize to another batch prepared at a different time from the same tissue blocks, even when stain normalization methods were applied. The impact of color consistenct will affect the generalization issues in deep learning for digital pathology studies. 
+        We show that a well-trained DNN model trained on one batch of histological slides failed to generalize to another batch prepared at a different time from the same tissue blocks, even when stain normalization methods were applied. The impact of color consistency will affect the generalization issues in deep learning for digital pathology studies. 
       </span>
     </font>
   </div>
@@ -609,7 +609,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3" style="font-family: 'Font', Calibri;">
       <a style="text-decoration: none;">
-        <span style="color: #B2533E;">Biomendical Optics Express, 2024</span>
+        <span style="color: #B2533E;">Biomedical Optics Express, 2024</span>
         &nbsp; &nbsp;
         <span style="color: #186F65;"><strong>Editor's Pick</strong> </span>
       </a>
@@ -785,7 +785,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
         &nbsp; &nbsp;  <span style="color: #186F65;">[Code]</span>
       </a>
       <a href="https://doi.org/10.22002/dw66e-mbs82" style="text-decoration: none;">
-        &nbsp; &nbsp;  <span style="color: #FCE09B;">{Data}</span>
+        &nbsp; &nbsp;  <span style="color: #FCE09B;">[Data]</span>
       </a>
       <a href="https://www.caltech.edu/about/news/using-ai-to-predict-the-spread-of-lung-cancer/" style="text-decoration: none;">
       &nbsp; &nbsp;
@@ -838,7 +838,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
         &nbsp; &nbsp;  <span style="color: #186F65;">[Project Page]</span>
       </a>
       <a href="https://doi.org/10.22002/7aer7-qhf77" style="text-decoration: none;">
-        &nbsp; &nbsp;  <span style="color: #FCE09B;">{Data}</span>
+        &nbsp; &nbsp;  <span style="color: #FCE09B;">[Data]</span>
       </a>
     </font>
     <br>
@@ -876,7 +876,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3" style="font-family: 'Font', Calibri;">
       <a style="text-decoration: none;">
-        <span style="color: #B2533E;">Sci. Rep., 2022</span>
+        <span style="color: #B2533E;">Scientific Reports, 2022</span>
       </a>
       <a href="/publications/Automatic_detection.txt" style="text-decoration: none;">
         &nbsp; &nbsp;  <span style="color: #B5CB99;">(BibTex)</span>
@@ -916,7 +916,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3" style="font-family: 'Font', Calibri;">
       <a style="text-decoration: none;">
-        <span style="color: #B2533E;">Opt. Eng., 2022</span>
+        <span style="color: #B2533E;">Optical Engineering, 2022</span>
       </a>
       <a href="/publications/Analysis_of.txt" style="text-decoration: none;">
         &nbsp; &nbsp;  <span style="color: #B5CB99;">(BibTex)</span>
@@ -925,7 +925,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3">
       <span style="color: gray;">
-        We applied a thorough analysis in digital refocusing mechanism for Fourier ptychographic microscopy. It explains why a simple propagation physical model cannot succeed in a post-reconstrution manner.
+        We applied a thorough analysis in digital refocusing mechanism for Fourier ptychographic microscopy. It explains why a simple propagation physical model cannot succeed in a post-reconstruction manner.
       </span>
     </font>
   </div>
@@ -956,7 +956,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3" style="font-family: 'Font', Calibri;">
       <a style="text-decoration: none;">
-        <span style="color: #B2533E;">Light Adv. Manuf., 2022</span>
+        <span style="color: #B2533E;">Light: Advanced Manufacturing, 2022</span>
       </a>
       <a href="/publications/Dual_wave.txt" style="text-decoration: none;">
         &nbsp; &nbsp;  <span style="color: #B5CB99;">(BibTex)</span>
@@ -996,7 +996,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3" style="font-family: 'Font', Calibri;">
       <a style="text-decoration: none;"> 
-        <span style="color: #B2533E;">Appl. Opt., 2022</span>
+        <span style="color: #B2533E;">Applied Optics, 2022</span>
       </a>
       <a href="https://udayton.edu/blogs/engineering/2022/22-03-07-eop-digital-holography.php" style="text-decoration: none;">
         &nbsp; &nbsp;
@@ -1040,7 +1040,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3" style="font-family: 'Font', Calibri;">
       <a style="text-decoration: none;">
-        <span style="color: #B2533E;">Appl. Opt., 2022</span>
+        <span style="color: #B2533E;">Applied Optics, 2022</span>
       </a>
       <a href="/publications/Use_of.txt" style="text-decoration: none;">
         &nbsp; &nbsp;  <span style="color: #B5CB99;">(BibTex)</span>
@@ -1081,7 +1081,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3" style="font-family: 'Font', Calibri;">
       <a style="text-decoration: none;">
-        <span style="color: #B2533E;">Appl. Opt., 2021</span>
+        <span style="color: #B2533E;">Applied Optics, 2021</span>
       </a>
       <a href="/publications/Performance_analysis.txt" style="text-decoration: none;">
         &nbsp; &nbsp;  <span style="color: #B5CB99;">(BibTex)</span>
@@ -1090,7 +1090,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3">
       <span style="color: gray;">
-        Transport of intensity equation can facilitate wrapping free phase retrieval for digital holography. We compares its performance with traditional off-axis single- and dual-wavelength techniques. 
+        Transport of intensity equation can facilitate wrapping free phase retrieval for digital holography. We compare its performance with traditional off-axis single- and dual-wavelength techniques. 
       </span>
     </font>
   </div>
@@ -1120,7 +1120,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3" style="font-family: 'Font', Calibri;">
         <a style="text-decoration: none;">
-          <span style="color: #B2533E;">Appl. Opt., 2021</span>
+          <span style="color: #B2533E;">Applied Optics, 2021</span>
         </a>
         <a href="/publications/Single_shot.txt" style="text-decoration: none;">
           &nbsp; &nbsp;  <span style="color: #B5CB99;">(BibTex)</span>
@@ -1129,7 +1129,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3">
       <span style="color: gray;">
-        We demonstrates a simple and robust technique of Moiré topography with single-image capture and incorporating digital filtering along with a four-step digitally implemented phase-shifting method for 3D surface mapping.
+        We demonstrate a simple and robust technique of Moiré topography with single-image capture and incorporating digital filtering along with a four-step digitally implemented phase-shifting method for 3D surface mapping.
       </span>
     </font>
   </div>
@@ -1162,7 +1162,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3" style="font-family: 'Font', Calibri;">
       <a style="text-decoration: none;">
-        <span style="color: #B2533E;">Appl. Opt., 2019</span>
+        <span style="color: #B2533E;">Applied Optics, 2019</span>
       </a>
       <a href="/publications/Digital_correlation.txt" style="text-decoration: none;">
         &nbsp; &nbsp;  <span style="color: #B5CB99;">(BibTex)</span>
@@ -1171,7 +1171,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3">
       <span style="color: gray;">
-        A digital correlation method of a computer-generated hologram (CGH) can encode 3D spatial data information into a 2D hologram. We demonstrate its application in for 3D face recognition.
+        A digital correlation method of a computer-generated hologram (CGH) can encode 3D spatial data information into a 2D hologram. We demonstrate its application in 3D face recognition.
       </span>
     </font>
   </div>
@@ -1202,7 +1202,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3" style="font-family: 'Font', Calibri;">
       <a style="text-decoration: none;">
-        <span style="color: #B2533E;">Appl. Opt., 2019</span>
+        <span style="color: #B2533E;">Applied Optics, 2019</span>
       </a>
       <a href="/publications/3D_object.txt" style="text-decoration: none;">
         &nbsp; &nbsp;  <span style="color: #B5CB99;">(BibTex)</span>
@@ -1211,7 +1211,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3">
       <span style="color: gray;">
-        Digitally recorded holograms encode three-dimensional obejct information into a 2D images (hologram). This work demonstrates the correlation of the holograms as metric to reveal object topographic features.
+        Digitally recorded holograms encode three-dimensional object information into a 2D image (hologram). This work demonstrates the correlation of the holograms as metric to reveal object topographic features.
       </span>
     </font>
   </div>
@@ -1244,7 +1244,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <br>
     <font size="3" style="font-family: 'Font', Calibri;">
       <a style="text-decoration: none;">
-        <span style="color: #B2533E;"> J. Mater. Chem. A, 2018 </span>
+        <span style="color: #B2533E;"> Journal of Materials Chemistry A, 2018 </span>
       </a>
       <a href="/publications/Sulfur_dioxide_gas-sensitive.txt" style="text-decoration: none;">
         &nbsp; &nbsp; <span style="color: #B5CB99;">(BibTex)</span>

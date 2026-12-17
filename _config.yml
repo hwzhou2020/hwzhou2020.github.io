@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Haowen Zhou's Homepage"
 title_separator          : "-"
 name                     : &name "Haowen Zhou"
-description              : &description "Haowen Zhou's homepage."
+description              : &description "Haowen Zhou is a postdoctoral scholar at Stanford University working on agentic AI systems for hardware."
 url                      : https://hwzhou2020.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "hwzhou2020/hwzhou2020.github.io"
@@ -62,7 +62,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : "og-photo.jpg" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
