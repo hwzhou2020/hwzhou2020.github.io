@@ -231,7 +231,10 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
     <font size="3" style="font-family: 'Font', Calibri;">
       <a style="text-decoration: none;">
         <span style="color: #B2533E;">PhD Thesis, Caltech 2026</span>
+      </a>
+      <a href="https://www.ee.caltech.edu/academics/wilts-prize" style="text-decoration: none;">
         &nbsp; &nbsp;
+        <span style="color: #186F65;"><strong>Charles Wilts Prize</strong> </span>
       </a>
     </font>
   </div>
@@ -608,6 +611,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
       <a style="text-decoration: none;">
         <span style="color: #B2533E;">Biomendical Optics Express, 2024</span>
         &nbsp; &nbsp;
+        <span style="color: #186F65;"><strong>Editor's Pick</strong> </span>
       </a>
       <a href="/publications/WSI-APIC.txt" style="text-decoration: none;">
         &nbsp; &nbsp;  <span style="color: #B5CB99;">(BibTex)</span>
