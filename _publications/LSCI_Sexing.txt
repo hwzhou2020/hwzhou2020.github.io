@@ -1,0 +1,13 @@
+@article{mahler2026detection,
+      title={Detection of non-invasive sexing of early chick embryos in intact eggs using laser speckle contrast imaging and deep neural networks},
+      author={Simon Mahler and Anika Arora and Carol Readhead and Siyuan Yin and Surya Narayanan Hari and Ellie Wang and Cecilia I. Moxley and Abdullahi A. Adeboye and Zhenyu Dong and Haowen Zhou and Xi Chen and Marianne Bronner and Changhuei Yang},
+      journal={PLOS ONE},
+      volume={21},
+      number={6},
+      pages={e0323847},
+      year={2026},
+      month={Jun},
+      publisher={Public Library of Science},
+      doi={10.1371/journal.pone.0323847},
+      url={https://doi.org/10.1371/journal.pone.0323847},
+}

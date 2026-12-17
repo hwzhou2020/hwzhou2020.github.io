@@ -1,0 +1,9 @@
+@misc{chen2026physhowgroundingproceduralknowledge,
+      title={PhysHow: Grounding Procedural Knowledge into Physical Experience}, 
+      author={Jieneng Chen and Ruihong Shen and Chengxin Qian and Evans Han and Haowen Zhou and Sean Wu and Joshua B. Tenenbaum and Zhanpeng He and James Zou and Jiajun Wu},
+      year={2026},
+      eprint={2612.17324},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2612.17324}, 
+}

@@ -163,6 +163,49 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
 
 <h2 id="y2026" class="publication-year-heading">2026</h2>
 
+<!-- pub 25 -->
+<div class="publication">
+  <div class="publication-image">
+    <img src="https://raw.githubusercontent.com/hwzhou2020/hwzhou2020.github.io/master/_publications/PhysHow.png" width="150" height="150">
+  </div><div class="publication-details">
+    <font size="4">
+      <a href="https://arxiv.org/abs/2612.17324" 
+      style="text-decoration: none;">
+        <span style="color: #191717;">
+          <strong>
+            25. PhysHow: Grounding procedural knowledge into physical experience
+          </strong>
+        </span>
+      </a>
+    </font>
+    <br>
+    <font size="3">
+      <span style="color: #A4907C;">
+        Jieneng Chen*, Ruihong Shen*, Chengxin Qian*, Evans Han, <span style="color: #213555;"><strong>Haowen Zhou,</strong></span> Sean Wu, Joshua B. Tenenbaum, Zhanpeng He, James Zou, Jiajun Wu
+      </span>
+    </font>
+    <br>
+    <font size="3" style="font-family: 'Font', Calibri;">
+      <a style="text-decoration: none;">
+        <span style="color: #B2533E;">arXiv, 2026</span>
+        &nbsp; &nbsp;
+      </a>
+      <a href="/publications/PhysHow.txt" style="text-decoration: none;">
+        &nbsp; &nbsp;  <span style="color: #B5CB99;">(BibTex)</span>
+      </a>
+      <a href="https://physhow.github.io" style="text-decoration: none;">
+        &nbsp; &nbsp;  <span style="color: #186F65;">[Project Page]</span>
+      </a>
+    </font>
+    <br>
+    <font size="3">
+      <span style="color: gray;">
+         We present PhysHow, which grounds written how-to guides into automatically verified simulation environments, where robots can practice and gain physical experience. The resulting PhysHow-Studio is a collection of 500 environments, and the experience derived from it also improves real-world robot execution.
+      </span>
+    </font>
+  </div>
+</div>
+
 <!-- pub 23 -->
 <div class="publication">
   <div class="publication-image">
@@ -194,7 +237,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
   </div>
 </div>
 
-<!-- pub 23 -->
+<!-- pub 24 -->
 <div class="publication">
   <div class="publication-image">
     <img src="https://raw.githubusercontent.com/hwzhou2020/hwzhou2020.github.io/master/_publications/DAbI.png" width="150" height="150">
@@ -204,7 +247,7 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
       style="text-decoration: none;">
         <span style="color: #191717;">
           <strong>
-            23. Digital defocus aberration interference for automated optical microscopy
+            24. Digital defocus aberration interference for automated optical microscopy
           </strong>
         </span>
       </a>
@@ -233,6 +276,46 @@ Note: Not all papers are publicly available. Publisher subscriptions may be need
       <span style="color: gray;">
          We recently observed a phenomenon that the digitally summed Fourier spectrum of two images acquired from two-angle illumination exhibits interference-like fringe modulation when the sample is out-of-focus.
          These digital fringes correlate directly with defocus through a physics-based relation. Based on this principle, we developed an automatic, efficient, and generalizable defocus detection method termed digital defocus aberration interference (DAbI).
+      </span>
+    </font>
+  </div>
+</div>
+
+<!-- pub 23 -->
+<div class="publication">
+  <div class="publication-image">
+    <img src="https://raw.githubusercontent.com/hwzhou2020/hwzhou2020.github.io/master/_publications/LSCI_Sexing.png" width="150" height="150">
+  </div><div class="publication-details">
+    <font size="4">
+      <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323847" 
+      style="text-decoration: none;">
+        <span style="color: #191717;">
+          <strong>
+            23. Detection of non-invasive sexing of early chick embryos in intact eggs using laser speckle contrast imaging and deep neural networks
+          </strong>
+        </span>
+      </a>
+    </font>
+    <br>
+    <font size="3">
+      <span style="color: #A4907C;">
+        Simon Mahler*, Anika Arora*, Carol Readhead*, Siyuan Yin*, Surya Narayanan Hari, Ellie Wang, Cecilia I. Moxley, Abdullahi A. Adeboye, Zhenyu Dong, <span style="color: #213555;"><strong>Haowen Zhou,</strong></span> Xi Chen, Marianne Bronner, Changhuei Yang
+      </span>
+    </font>
+    <br>
+    <font size="3" style="font-family: 'Font', Calibri;">
+      <a style="text-decoration: none;">
+        <span style="color: #B2533E;">PLOS ONE, 2026</span>
+        &nbsp; &nbsp;
+      </a>
+      <a href="/publications/LSCI_Sexing.txt" style="text-decoration: none;">
+        &nbsp; &nbsp;  <span style="color: #B5CB99;">(BibTex)</span>
+      </a>
+    </font>
+    <br>
+    <font size="3">
+      <span style="color: gray;">
+         We used laser speckle contrast imaging (LSCI) to non-invasively image blood vessels in 1,251 intact chick eggs, and evaluated whether deep neural networks can identify sex from the vascular patterns at days 3 and 4 of incubation. Under the current conditions, the accuracy was not sufficient for practical early sex classification.
       </span>
     </font>
   </div>
