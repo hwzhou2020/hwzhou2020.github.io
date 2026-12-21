@@ -333,13 +333,19 @@
       },
       "counter": "american-kestrel-20261122-dsc07679-jpg"
     },
-    "count": 4,
+    "count": 7,
     "locations": [
-      "Coyote Hills Regional Park, California"
+      "Coyote Hills Regional Park, California",
+      "Point Reyes, California"
     ],
     "location_details": [
       {
         "name": "Coyote Hills Regional Park, California",
+        "country": "United States",
+        "state": "California"
+      },
+      {
+        "name": "Point Reyes, California",
         "country": "United States",
         "state": "California"
       }
@@ -911,14 +917,20 @@
       },
       "counter": "black-tail-deer-20260919-dsc02659-jpg"
     },
-    "count": 2,
+    "count": 5,
     "locations": [
       "Pescadero area, California",
+      "Point Reyes, California",
       "Sierra Vista area, California"
     ],
     "location_details": [
       {
         "name": "Pescadero area, California",
+        "country": "United States",
+        "state": "California"
+      },
+      {
+        "name": "Point Reyes, California",
         "country": "United States",
         "state": "California"
       },
@@ -1147,11 +1159,17 @@
       },
       "counter": "brewer-s-blackbird-jpg"
     },
-    "count": 1,
+    "count": 2,
     "locations": [
+      "Point Reyes, California",
       "Yosemite National Park, California"
     ],
     "location_details": [
+      {
+        "name": "Point Reyes, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Yosemite National Park, California",
         "country": "United States",
@@ -1272,29 +1290,30 @@
     "slug": "bushtit",
     "url": "/wildlife-gallery/bushtit/",
     "cover": {
-      "filename": "Bushtit.jpg",
-      "path": "/photo_gallery/bushtit/Bushtit.jpg",
-      "thumbnail": "/assets/images/wildlife/bushtit/420d2edc612246b9d529053e88e155ad11653342.webp",
-      "width": 1200,
-      "height": 800,
-      "caption": "Perched · bill open",
-      "location": "Descanso Gardens, California",
-      "date": "2026-03-22T03:28:19",
+      "filename": "20261206-DSC09479.jpg",
+      "path": "/photo_gallery/bushtit/20261206-DSC09479.jpg",
+      "thumbnail": "/assets/images/wildlife/bushtit/50382bc0470b5d3417bea24af7e0c3cd1ac30dfa.webp",
+      "width": 2155,
+      "height": 1437,
+      "caption": "Perched on an oak branch",
+      "location": "Stanford, California",
+      "date": "2026-12-06T15:43:09",
       "featured": false,
       "camera": {
         "model": "ILCE-7CM2",
         "lens": "FE 200-600mm F5.6-6.3 G OSS",
-        "iso": 6400,
+        "iso": 1000,
         "focal": 600,
         "aperture": 6.3,
-        "shutter": "1/640"
+        "shutter": "1/2000"
       },
-      "counter": "bushtit-jpg"
+      "counter": "bushtit-20261206-dsc09479-jpg"
     },
-    "count": 2,
+    "count": 6,
     "locations": [
       "Descanso Gardens, California",
-      "Irvine, California"
+      "Irvine, California",
+      "Stanford, California"
     ],
     "location_details": [
       {
@@ -1304,6 +1323,11 @@
       },
       {
         "name": "Irvine, California",
+        "country": "United States",
+        "state": "California"
+      },
+      {
+        "name": "Stanford, California",
         "country": "United States",
         "state": "California"
       }
@@ -1604,32 +1628,38 @@
     "slug": "california-quail",
     "url": "/wildlife-gallery/california-quail/",
     "cover": {
-      "filename": "California Quail.jpg",
-      "path": "/photo_gallery/california-quail/California Quail.jpg",
-      "thumbnail": "/assets/images/wildlife/california-quail/95bee924d3c6027fa078ccecb543d9d17198cb14.webp",
-      "width": 1200,
-      "height": 800,
-      "caption": "Male · perched",
-      "location": "Descanso Gardens, California",
-      "date": "2026-03-22T03:49:47",
+      "filename": "20261214-DSC09999.jpg",
+      "path": "/photo_gallery/california-quail/20261214-DSC09999.jpg",
+      "thumbnail": "/assets/images/wildlife/california-quail/a6b73847b1013094cd9f2de6e9087083e3ecd1c0.webp",
+      "width": 3504,
+      "height": 2336,
+      "caption": "Male · perched on a post",
+      "location": "Point Reyes, California",
+      "date": "2026-12-14T11:48:09",
       "featured": false,
       "camera": {
         "model": "ILCE-7CM2",
         "lens": "FE 200-600mm F5.6-6.3 G OSS",
-        "iso": 1250,
+        "iso": 1000,
         "focal": 600,
         "aperture": 6.3,
-        "shutter": "1/640"
+        "shutter": "1/1600"
       },
-      "counter": "california-quail-jpg"
+      "counter": "california-quail-20261214-dsc09999-jpg"
     },
-    "count": 1,
+    "count": 3,
     "locations": [
-      "Descanso Gardens, California"
+      "Descanso Gardens, California",
+      "Point Reyes, California"
     ],
     "location_details": [
       {
         "name": "Descanso Gardens, California",
+        "country": "United States",
+        "state": "California"
+      },
+      {
+        "name": "Point Reyes, California",
         "country": "United States",
         "state": "California"
       }
@@ -2396,6 +2426,52 @@
     ]
   },
   {
+    "name": "Coyote",
+    "category": "Mammals",
+    "group": "",
+    "scientific_name": "",
+    "description": "The coyote is an adaptable North American canid with pointed ears, a slender muzzle, and a bushy tail. It eats a varied diet including small animals, fruit, and other available foods.",
+    "references": [
+      {
+        "title": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/animal/coyote"
+      }
+    ],
+    "slug": "coyote",
+    "url": "/wildlife-gallery/coyote/",
+    "cover": {
+      "filename": "20261214-DSC09810.jpg",
+      "path": "/photo_gallery/coyote/20261214-DSC09810.jpg",
+      "thumbnail": "/assets/images/wildlife/coyote/dc0f673cf7c1c45b71097ff214417fae825aed53.webp",
+      "width": 2429,
+      "height": 1619,
+      "caption": "Standing alert on a ridge",
+      "location": "Point Reyes, California",
+      "date": "2026-12-14T09:48:25",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 1000,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/1600"
+      },
+      "counter": "coyote-20261214-dsc09810-jpg"
+    },
+    "count": 1,
+    "locations": [
+      "Point Reyes, California"
+    ],
+    "location_details": [
+      {
+        "name": "Point Reyes, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  {
     "name": "Dark-eyed Junco",
     "category": "Birds",
     "group": "Songbirds",
@@ -2462,30 +2538,31 @@
     "slug": "double-crested-cormorant",
     "url": "/wildlife-gallery/double-crested-cormorant/",
     "cover": {
-      "filename": "20260408-DSC00881.jpg",
-      "path": "/photo_gallery/double-crested-cormorant/20260408-DSC00881.jpg",
-      "thumbnail": "/assets/images/wildlife/double-crested-cormorant/228061183b399d0135079e7a7496782f5b57df67.webp",
-      "width": 1200,
-      "height": 800,
-      "caption": "Adult · swimming",
-      "location": "Orange County, California",
-      "date": "2026-04-08T05:21:49",
+      "filename": "20261214-DSC09957.jpg",
+      "path": "/photo_gallery/double-crested-cormorant/20261214-DSC09957.jpg",
+      "thumbnail": "/assets/images/wildlife/double-crested-cormorant/592712525cd5695466a03b9aa2f8433723f5d95a.webp",
+      "width": 1764,
+      "height": 1176,
+      "caption": "Immature · standing on a mudflat",
+      "location": "Point Reyes, California",
+      "date": "2026-12-14T11:21:51",
       "featured": false,
       "camera": {
         "model": "ILCE-7CM2",
         "lens": "FE 200-600mm F5.6-6.3 G OSS",
-        "iso": 1600,
+        "iso": 250,
         "focal": 600,
         "aperture": 6.3,
-        "shutter": "1/4000"
+        "shutter": "1/1600"
       },
-      "counter": "double-crested-cormorant-20260408-dsc00881-jpg"
+      "counter": "double-crested-cormorant-20261214-dsc09957-jpg"
     },
-    "count": 12,
+    "count": 13,
     "locations": [
       "Campbell, California",
       "Channel Islands, California",
       "Orange County, California",
+      "Point Reyes, California",
       "Sunnyvale, California"
     ],
     "location_details": [
@@ -2501,6 +2578,11 @@
       },
       {
         "name": "Orange County, California",
+        "country": "United States",
+        "state": "California"
+      },
+      {
+        "name": "Point Reyes, California",
         "country": "United States",
         "state": "California"
       },
@@ -2552,6 +2634,52 @@
     "location_details": [
       {
         "name": "Orange County, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  {
+    "name": "Elk",
+    "category": "Mammals",
+    "group": "",
+    "scientific_name": "",
+    "description": "Elk are large members of the deer family. Males grow branching antlers, which they shed and regrow each year. Tule elk are native to California and live at Point Reyes.",
+    "references": [
+      {
+        "title": "National Park Service",
+        "url": "https://www.nps.gov/pore/learn/nature/tule-elk.htm"
+      }
+    ],
+    "slug": "elk",
+    "url": "/wildlife-gallery/elk/",
+    "cover": {
+      "filename": "20261214-DSC09679.jpg",
+      "path": "/photo_gallery/elk/20261214-DSC09679.jpg",
+      "thumbnail": "/assets/images/wildlife/elk/e01b78613755399996050754e1a0e2acaf471ec0.webp",
+      "width": 3014,
+      "height": 2009,
+      "caption": "Male · bugling against the morning sky",
+      "location": "Point Reyes, California",
+      "date": "2026-12-14T09:06:58",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 400,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/1600"
+      },
+      "counter": "elk-20261214-dsc09679-jpg"
+    },
+    "count": 27,
+    "locations": [
+      "Point Reyes, California"
+    ],
+    "location_details": [
+      {
+        "name": "Point Reyes, California",
         "country": "United States",
         "state": "California"
       }
@@ -3867,10 +3995,11 @@
       },
       "counter": "killdeer-jpg"
     },
-    "count": 5,
+    "count": 7,
     "locations": [
       "Cuyama Valley, California",
-      "Mountain View, California"
+      "Mountain View, California",
+      "Point Reyes, California"
     ],
     "location_details": [
       {
@@ -3880,6 +4009,11 @@
       },
       {
         "name": "Mountain View, California",
+        "country": "United States",
+        "state": "California"
+      },
+      {
+        "name": "Point Reyes, California",
         "country": "United States",
         "state": "California"
       }
@@ -4030,6 +4164,52 @@
     "location_details": [
       {
         "name": "Orange County, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  {
+    "name": "Long-billed Curlew",
+    "category": "Birds",
+    "group": "Shorebirds & Gulls",
+    "scientific_name": "",
+    "description": "The Long-billed Curlew is a large shorebird with a long, downcurved bill and warm buff plumage. It forages for invertebrates in grasslands and coastal wetlands.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Long-billed_Curlew/id"
+      }
+    ],
+    "slug": "long-billed-curlew",
+    "url": "/wildlife-gallery/long-billed-curlew/",
+    "cover": {
+      "filename": "20261214-DSC00154.jpg",
+      "path": "/photo_gallery/long-billed-curlew/20261214-DSC00154.jpg",
+      "thumbnail": "/assets/images/wildlife/long-billed-curlew/a55e612cd99a38cb201bab7e5ed04864ab12b622.webp",
+      "width": 2849,
+      "height": 1899,
+      "caption": "Wading on reflective wet sand",
+      "location": "Point Reyes, California",
+      "date": "2026-12-14T14:05:01",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 100,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/640"
+      },
+      "counter": "long-billed-curlew-20261214-dsc00154-jpg"
+    },
+    "count": 4,
+    "locations": [
+      "Point Reyes, California"
+    ],
+    "location_details": [
+      {
+        "name": "Point Reyes, California",
         "country": "United States",
         "state": "California"
       }
@@ -4364,6 +4544,52 @@
     ]
   },
   {
+    "name": "Northern Elephant Seal",
+    "category": "Mammals",
+    "group": "",
+    "scientific_name": "",
+    "description": "The Northern Elephant Seal is a large, deep-diving marine mammal of the eastern Pacific. Adult males develop a prominent inflatable nose. These seals spend much of their lives at sea but return to beaches to breed and molt.",
+    "references": [
+      {
+        "title": "NOAA Fisheries",
+        "url": "https://www.fisheries.noaa.gov/species/northern-elephant-seal"
+      }
+    ],
+    "slug": "northern-elephant-seal",
+    "url": "/wildlife-gallery/northern-elephant-seal/",
+    "cover": {
+      "filename": "20261214-DSC00018.jpg",
+      "path": "/photo_gallery/northern-elephant-seal/20261214-DSC00018.jpg",
+      "thumbnail": "/assets/images/wildlife/northern-elephant-seal/09452ece7fd17baecf97f6c414a2cc437e4ff33e.webp",
+      "width": 2625,
+      "height": 1750,
+      "caption": "Male · water streaming from proboscis",
+      "location": "Point Reyes, California",
+      "date": "2026-12-14T12:36:19",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 800,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/1600"
+      },
+      "counter": "northern-elephant-seal-20261214-dsc00018-jpg"
+    },
+    "count": 5,
+    "locations": [
+      "Point Reyes, California"
+    ],
+    "location_details": [
+      {
+        "name": "Point Reyes, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  {
     "name": "Northern Harrier",
     "category": "Birds",
     "group": "Raptors & Owls",
@@ -4378,30 +4604,36 @@
     "slug": "northern-harrier",
     "url": "/wildlife-gallery/northern-harrier/",
     "cover": {
-      "filename": "20261120-DSC06724.jpg",
-      "path": "/photo_gallery/northern-harrier/20261120-DSC06724.jpg",
-      "thumbnail": "/assets/images/wildlife/northern-harrier/6c48bc35f4f725a38c68813dfaa9853e6f5faf60.webp",
-      "width": 1200,
-      "height": 800,
+      "filename": "20261214-DSC09659.jpg",
+      "path": "/photo_gallery/northern-harrier/20261214-DSC09659.jpg",
+      "thumbnail": "/assets/images/wildlife/northern-harrier/63f9414b4716b3edc236b973fdd38b8126a39f28.webp",
+      "width": 2017,
+      "height": 1345,
       "caption": "In flight · wings raised",
-      "location": "Sunnyvale, California",
-      "date": "2026-11-20T17:39:49",
+      "location": "Point Reyes, California",
+      "date": "2026-12-14T08:53:11",
       "featured": false,
       "camera": {
         "model": "ILCE-7CM2",
         "lens": "FE 200-600mm F5.6-6.3 G OSS",
-        "iso": 1600,
-        "focal": 200,
-        "aperture": 5.6,
-        "shutter": "1/4000"
+        "iso": 1000,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/1600"
       },
-      "counter": "northern-harrier-20261120-dsc06724-jpg"
+      "counter": "northern-harrier-20261214-dsc09659-jpg"
     },
-    "count": 2,
+    "count": 7,
     "locations": [
+      "Point Reyes, California",
       "Sunnyvale, California"
     ],
     "location_details": [
+      {
+        "name": "Point Reyes, California",
+        "country": "United States",
+        "state": "California"
+      },
       {
         "name": "Sunnyvale, California",
         "country": "United States",
@@ -5160,6 +5392,52 @@
       },
       {
         "name": "San Francisco Bay Area, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  {
+    "name": "Red-throated Loon",
+    "category": "Birds",
+    "group": "Waterbirds",
+    "scientific_name": "",
+    "description": "The Red-throated Loon is a slender diving waterbird with a thin, slightly upturned bill. In nonbreeding plumage it has a pale face and throat and a dark back flecked with white. It breeds on northern tundra and spends the winter along coasts, diving for fish.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Red-throated_Loon/overview"
+      }
+    ],
+    "slug": "red-throated-loon",
+    "url": "/wildlife-gallery/red-throated-loon/",
+    "cover": {
+      "filename": "20261214-DSC09940.jpg",
+      "path": "/photo_gallery/red-throated-loon/20261214-DSC09940.jpg",
+      "thumbnail": "/assets/images/wildlife/red-throated-loon/757e9eeaa0f579b4e01e2c50193060334ca672d3.webp",
+      "width": 2174,
+      "height": 1449,
+      "caption": "Nonbreeding plumage - swimming",
+      "location": "Point Reyes, California",
+      "date": "2026-12-14T11:07:00",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 160,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/500"
+      },
+      "counter": "red-throated-loon-20261214-dsc09940-jpg"
+    },
+    "count": 1,
+    "locations": [
+      "Point Reyes, California"
+    ],
+    "location_details": [
+      {
+        "name": "Point Reyes, California",
         "country": "United States",
         "state": "California"
       }
@@ -6541,10 +6819,11 @@
       },
       "counter": "western-gull-20260408-dsc00923-jpg"
     },
-    "count": 5,
+    "count": 6,
     "locations": [
       "Channel Islands, California",
-      "Orange County, California"
+      "Orange County, California",
+      "Point Reyes, California"
     ],
     "location_details": [
       {
@@ -6554,6 +6833,57 @@
       },
       {
         "name": "Orange County, California",
+        "country": "United States",
+        "state": "California"
+      },
+      {
+        "name": "Point Reyes, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  {
+    "name": "Western Meadowlark",
+    "category": "Birds",
+    "group": "Songbirds",
+    "scientific_name": "",
+    "description": "The Western Meadowlark is a grassland songbird with a bright yellow breast, black V-shaped bib, and patterned brown upperparts. It forages on the ground for insects and seeds and often sings from exposed perches.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Western_Meadowlark"
+      }
+    ],
+    "slug": "western-meadowlark",
+    "url": "/wildlife-gallery/western-meadowlark/",
+    "cover": {
+      "filename": "20261214-DSC09911.jpg",
+      "path": "/photo_gallery/western-meadowlark/20261214-DSC09911.jpg",
+      "thumbnail": "/assets/images/wildlife/western-meadowlark/cf566677943592eaa815e1fa604aeec06def76aa.webp",
+      "width": 2264,
+      "height": 1509,
+      "caption": "Perched atop coastal scrub",
+      "location": "Point Reyes, California",
+      "date": "2026-12-14T10:40:39",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 250,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/500"
+      },
+      "counter": "western-meadowlark-20261214-dsc09911-jpg"
+    },
+    "count": 2,
+    "locations": [
+      "Point Reyes, California"
+    ],
+    "location_details": [
+      {
+        "name": "Point Reyes, California",
         "country": "United States",
         "state": "California"
       }
@@ -6783,10 +7113,12 @@
       },
       "counter": "white-crowned-sparrow-jpg"
     },
-    "count": 2,
+    "count": 5,
     "locations": [
       "Cuyama Valley, California",
-      "Descanso Gardens, California"
+      "Descanso Gardens, California",
+      "Point Reyes, California",
+      "Stanford, California"
     ],
     "location_details": [
       {
@@ -6796,6 +7128,16 @@
       },
       {
         "name": "Descanso Gardens, California",
+        "country": "United States",
+        "state": "California"
+      },
+      {
+        "name": "Point Reyes, California",
+        "country": "United States",
+        "state": "California"
+      },
+      {
+        "name": "Stanford, California",
         "country": "United States",
         "state": "California"
       }

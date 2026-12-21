@@ -2,7 +2,7 @@
   "name": "Bushtit",
   "category": "Birds",
   "group": "Songbirds",
-  "cover": "Bushtit.jpg",
+  "cover": "20261206-DSC09479.jpg",
   "description": "The Bushtit is a tiny, long-tailed songbird usually encountered as part of a busy flock. Groups move through shrubs and woodland edges, keeping in touch with soft calls while inspecting leaves and twigs for insects and spiders. Individuals often hang upside down to reach food beneath foliage. Their nests are equally distinctive: elongated, hanging pouches woven from plant material and spider silk. The flock's constant movement often makes a clear view brief but rewarding.",
   "references": [
     {
@@ -38,6 +38,10 @@
         ],
         "precision": "broad outing location; no GPS coordinates"
       }
-    }
+    },
+    "20261206-DSC09479.jpg": {"caption": "Perched on an oak branch", "location": "Stanford, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-06", "precision": "broad outing location; no GPS coordinates"}},
+    "20261206-DSC09491.jpg": {"caption": "Hanging head-down in foliage", "location": "Stanford, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-06", "precision": "broad outing location; no GPS coordinates"}},
+    "20261206-DSC09496.jpg": {"caption": "Reaching into foliage", "location": "Stanford, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-06", "precision": "broad outing location; no GPS coordinates"}},
+    "20261206-DSC09500.jpg": {"caption": "Perched facing away", "location": "Stanford, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-06", "precision": "broad outing location; no GPS coordinates"}}
   }
 }

@@ -1,0 +1,15 @@
+{
+  "name": "Northern Elephant Seal",
+  "category": "Mammals",
+  "group": "",
+  "cover": "20261214-DSC00018.jpg",
+  "description": "The Northern Elephant Seal is a large, deep-diving marine mammal of the eastern Pacific. Adult males develop a prominent inflatable nose. These seals spend much of their lives at sea but return to beaches to breed and molt.",
+  "references": [{"title": "NOAA Fisheries", "url": "https://www.fisheries.noaa.gov/species/northern-elephant-seal"}],
+  "photos": {
+    "20261214-DSC00018.jpg": {"caption": "Male · water streaming from proboscis", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location; no GPS coordinates"}},
+    "20261214-DSC00019.jpg": {"caption": "Male · in rippling shallows", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location; no GPS coordinates"}},
+    "20261214-DSC00022.jpg": {"caption": "Male · splashing in the water", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location; no GPS coordinates"}},
+    "20261214-DSC00034.jpg": {"caption": "Male · head raised with mouth open", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location; no GPS coordinates"}},
+    "20261214-DSC00045.jpg": {"caption": "Male · head tilted back above the water", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location; no GPS coordinates"}}
+  }
+}

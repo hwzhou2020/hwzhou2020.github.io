@@ -2,7 +2,7 @@
   "name": "Double-crested Cormorant",
   "category": "Birds",
   "group": "Waterbirds",
-  "cover": "20260408-DSC00881.jpg",
+  "cover": "20261214-DSC09957.jpg",
   "description": "The Double-crested Cormorant is a dark waterbird often seen swimming low in the water or resting with its wings spread. It inhabits both freshwater and coastal environments across North America, diving to pursue fish beneath the surface. Adults have orange-yellow facial skin, while young birds are generally browner. The small head crests that give the species its name are most apparent during breeding. Colonies may form in trees or on relatively isolated ground near productive fishing areas.",
   "references": [
     {
@@ -168,6 +168,7 @@
         "outing_date": "2026-12-05",
         "precision": "city"
       }
-    }
+    },
+"20261214-DSC09957.jpg": {"caption": "Immature · standing on a mudflat", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location; no GPS coordinates"}}
   }
 }

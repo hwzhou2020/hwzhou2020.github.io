@@ -2,7 +2,7 @@
   "name": "California Quail",
   "category": "Birds",
   "group": "Other Birds",
-  "cover": "California Quail.jpg",
+  "cover": "20261214-DSC09999.jpg",
   "description": "The California Quail is a ground-dwelling bird of scrub, chaparral, foothills, and nearby gardens. Its forward-curving head plume gives it an immediately recognizable silhouette. Groups called coveys move between feeding areas and protective cover, searching the ground for seeds, leaves, and small invertebrates. Nests are usually concealed at ground level. Watching a covey reveals a mixture of careful pauses, quick runs, and frequent calls as the birds maintain contact with one another.",
   "references": [
     {
@@ -27,6 +27,8 @@
         ],
         "precision": "broad outing location; no GPS coordinates"
       }
-    }
+    },
+    "20261214-DSC09997.jpg": {"caption": "Male · looking down from a post", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location; no GPS coordinates"}},
+    "20261214-DSC09999.jpg": {"caption": "Male · perched on a post", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location; no GPS coordinates"}}
   }
 }

@@ -46,6 +46,9 @@
         "outing_date": "2026-11-22",
         "precision": "park"
       }
-    }
+    },
+    "20261214-DSC09877.jpg": {"caption": "In flight against blue sky", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location"}},
+    "20261214-DSC09881.jpg": {"caption": "In flight with wings raised", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location"}},
+"20261214-DSC09888.jpg": {"caption": "Perched on a fence post", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location"}}
   }
 }

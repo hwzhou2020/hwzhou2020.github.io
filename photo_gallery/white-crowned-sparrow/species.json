@@ -11,6 +11,17 @@
     }
   ],
   "photos": {
+    "20261206-DSC09545.jpg": {
+      "caption": "Adult · standing in grass",
+      "location": "Stanford, California",
+      "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-06", "precision": "city"}
+    },
+    "20261206-DSC09549.jpg": {
+      "caption": "Adult · looking down in grass",
+      "location": "Stanford, California",
+      "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-06", "precision": "city"}
+    },
+
     "20260316-DSC07071.jpg": {
       "caption": "Adult · perched",
       "location": "Cuyama Valley, California",
@@ -35,6 +46,7 @@
         ],
         "precision": "broad outing location; no GPS coordinates"
       }
-    }
+    },
+"20261214-DSC09920.jpg": {"caption": "Immature · perched on a fence post", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location"}}
   }
 }

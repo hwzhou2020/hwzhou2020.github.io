@@ -1,4 +1,5 @@
 {
+
   "name": "Black-tailed Deer",
   "category": "Mammals",
   "description": "Black-tailed deer are coastal forms of mule deer associated with western North American forests, woodland edges, and meadows. Their dark tails and large ears are useful features, although appearance varies with age and season. They feed on grasses, leaves, and other vegetation, often moving between sheltered cover and more open feeding areas. This album keeps the broad Black-tailed Deer label rather than assigning a particular subspecies without additional identification information.",
@@ -38,6 +39,9 @@
         ],
         "precision": "broad outing location; no GPS coordinates"
       }
-    }
+    },
+    "20261214-DSC00098.jpg": {"caption": "Male · walking through sunlit brush", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location"}}, 
+    "20261214-DSC00104.jpg": {"caption": "Male · reaching toward branches", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location"}}, 
+    "20261214-DSC00110.jpg": {"caption": "Male · alert in a clearing", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location"}}
   }
 }

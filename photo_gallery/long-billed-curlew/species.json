@@ -1,0 +1,51 @@
+{
+    "name": "Long-billed Curlew",
+    "group": "Shorebirds & Gulls",
+    "description": "The Long-billed Curlew is a large shorebird with a long, downcurved bill and warm buff plumage. It forages for invertebrates in grasslands and coastal wetlands.",
+    "category": "Birds",
+    "references": [
+        {
+            "title": "Cornell Lab of Ornithology: All About Birds",
+            "url": "https://www.allaboutbirds.org/guide/Long-billed_Curlew/id"
+        }
+    ],
+    "cover": "20261214-DSC00154.jpg",
+    "photos": {
+        "20261214-DSC00137.jpg": {
+            "caption": "Standing in shallow water",
+            "location": "Point Reyes, California",
+            "location_source": {
+                "type": "photographer_confirmed",
+                "outing_date": "2026-12-14",
+                "precision": "broad outing location"
+            }
+        },
+        "20261214-DSC00154.jpg": {
+            "caption": "Wading on reflective wet sand",
+            "location": "Point Reyes, California",
+            "location_source": {
+                "type": "photographer_confirmed",
+                "outing_date": "2026-12-14",
+                "precision": "broad outing location"
+            }
+        },
+        "20261214-DSC00167.jpg": {
+            "caption": "Walking along the surf",
+            "location": "Point Reyes, California",
+            "location_source": {
+                "type": "photographer_confirmed",
+                "outing_date": "2026-12-14",
+                "precision": "broad outing location"
+            }
+        },
+        "20261214-DSC00168.jpg": {
+            "caption": "Probing wet sand",
+            "location": "Point Reyes, California",
+            "location_source": {
+                "type": "photographer_confirmed",
+                "outing_date": "2026-12-14",
+                "precision": "broad outing location"
+            }
+        }
+    }
+}

@@ -2,7 +2,7 @@
   "name": "Northern Harrier",
   "category": "Birds",
   "group": "Raptors & Owls",
-  "cover": "20261120-DSC06724.jpg",
+  "cover": "20261214-DSC09659.jpg",
   "description": "The Northern Harrier searches open grasslands and marshes with a low, buoyant flight, often holding its long wings in a shallow V. Its white rump patch is a useful field mark, while an owl-like facial disk helps it locate prey by sound. Small mammals and birds make up much of its diet. Adult males are gray above, while females and young birds are brown; juveniles often have warm cinnamon underparts. Harriers nest on the ground among dense vegetation, making intact grasslands and wetlands important habitat.",
   "references": [
     {
@@ -28,6 +28,11 @@
         "outing_date": "2026-11-20",
         "precision": "city"
       }
-    }
+    },
+"20261214-DSC09659.jpg": {"caption": "In flight · wings raised", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "region"}},
+"20261214-DSC09661.jpg": {"caption": "In flight · over blue water", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "region"}},
+"20261214-DSC09656.jpg": {"caption": "In flight · low over sunlit brush", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "region"}},
+"20261214-DSC09672.jpg": {"caption": "In flight · low over coastal scrub", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "region"}},
+"20261214-DSC09673.jpg": {"caption": "In flight · tail fanned over scrub", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "region"}}
   }
 }

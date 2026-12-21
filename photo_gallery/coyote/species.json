@@ -1,0 +1,11 @@
+{
+  "name": "Coyote",
+  "category": "Mammals",
+  "group": "",
+  "description": "The coyote is an adaptable North American canid with pointed ears, a slender muzzle, and a bushy tail. It eats a varied diet including small animals, fruit, and other available foods.",
+  "references": [{"title": "Encyclopaedia Britannica", "url": "https://www.britannica.com/animal/coyote"}],
+  "cover": "20261214-DSC09810.jpg",
+  "photos": {
+    "20261214-DSC09810.jpg": {"caption": "Standing alert on a ridge", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location; no GPS coordinates"}}
+  }
+}

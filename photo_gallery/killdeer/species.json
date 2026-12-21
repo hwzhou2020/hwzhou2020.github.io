@@ -11,6 +11,9 @@
     }
   ],
   "photos": {
+    "20261214-DSC00015.jpg": {"caption": "Standing on the beach", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location; no GPS coordinates"}},
+    "20261214-DSC00016.jpg": {"caption": "Looking back on the beach", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location; no GPS coordinates"}},
+
     "20260316-DSC07407.jpg": {
       "caption": "Wading",
       "location": "Cuyama Valley, California",

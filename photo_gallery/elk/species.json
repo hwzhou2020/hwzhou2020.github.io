@@ -1,0 +1,258 @@
+{
+  "name": "Elk",
+  "category": "Mammals",
+  "group": "",
+  "description": "Elk are large members of the deer family. Males grow branching antlers, which they shed and regrow each year. Tule elk are native to California and live at Point Reyes.",
+  "references": [
+    {
+      "title": "National Park Service",
+      "url": "https://www.nps.gov/pore/learn/nature/tule-elk.htm"
+    }
+  ],
+  "cover": "20261214-DSC09679.jpg",
+  "photos": {
+    "20261214-DSC09678.jpg": {
+      "caption": "Male · bugling on a backlit ridge",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09679.jpg": {
+      "caption": "Male · bugling against the morning sky",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09682.jpg": {
+      "caption": "Male · following another elk",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09688.jpg": {
+      "caption": "Male · bugling with head raised",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09690.jpg": {
+      "caption": "Male · bugling in profile",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09691.jpg": {
+      "caption": "Male · bugling in silhouette",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09696.jpg": {
+      "caption": "Male · facing another elk on the ridge",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09725.jpg": {
+      "caption": "Male · walking through brush",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09726.jpg": {
+      "caption": "Male · walking in warm light",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09729.jpg": {
+      "caption": "Male with two elk on the ridge",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09733.jpg": {
+      "caption": "Male and companions moving away",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09743.jpg": {
+      "caption": "Young male · backlit against water",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09745.jpg": {
+      "caption": "Young male · looking back",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09757.jpg": {
+      "caption": "Male · grazing among low shrubs",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09770.jpg": {
+      "caption": "Young males grazing with a resting elk",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09777.jpg": {
+      "caption": "Young males resting together",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09788.jpg": {
+      "caption": "Male · grazing among the herd",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09797.jpg": {
+      "caption": "Male · resting, antlers seen from behind",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09798.jpg": {
+      "caption": "Male · resting with head turned",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09895.jpg": {
+      "caption": "Young elk among the herd",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC00070.jpg": {
+      "caption": "Male · head lowered on a grassy ridge",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC00081.jpg": {
+      "caption": "Male · profile on a backlit ridge",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09645.jpg": {
+      "caption": "Young male · profile in warm light",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09650.jpg": {
+      "caption": "Young male · looking toward the camera, twig on antler",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09651.jpg": {
+      "caption": "Young male · walking across a grassy ridge",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09652.jpg": {
+      "caption": "Young male · profile with twig on antler",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261214-DSC09611.jpg": {
+      "caption": "Grazing on a hillside above the trail",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    }
+  }
+}
