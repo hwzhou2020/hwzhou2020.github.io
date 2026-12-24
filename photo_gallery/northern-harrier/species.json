@@ -29,10 +29,68 @@
         "precision": "city"
       }
     },
-"20261214-DSC09659.jpg": {"caption": "In flight · wings raised", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "region"}},
-"20261214-DSC09661.jpg": {"caption": "In flight · over blue water", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "region"}},
-"20261214-DSC09656.jpg": {"caption": "In flight · low over sunlit brush", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "region"}},
-"20261214-DSC09672.jpg": {"caption": "In flight · low over coastal scrub", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "region"}},
-"20261214-DSC09673.jpg": {"caption": "In flight · tail fanned over scrub", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "region"}}
+    "20261214-DSC09659.jpg": {
+      "caption": "In flight · wings raised",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "region"
+      }
+    },
+    "20261214-DSC09661.jpg": {
+      "caption": "In flight · over blue water",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "region"
+      }
+    },
+    "20261214-DSC09656.jpg": {
+      "caption": "In flight · low over sunlit brush",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "region"
+      }
+    },
+    "20261214-DSC09672.jpg": {
+      "caption": "In flight · low over coastal scrub",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "region"
+      }
+    },
+    "20261214-DSC09673.jpg": {
+      "caption": "In flight · tail fanned over scrub",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "region"
+      }
+    },
+    "20261223-DSC00275.jpg": {
+      "caption": "Gliding past a distant tower",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00276.jpg": {
+      "caption": "In flight with wings raised",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    }
   }
 }

@@ -239,6 +239,38 @@
     "aperture": 6.3,
     "shutter": "1/1600"
   },
+  "american-kestrel/20261223-DSC00582.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 1600,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "american-kestrel/20261223-DSC00593.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 2500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "american-kestrel/20261223-DSC00601.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 1600,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "american-kestrel/20261223-DSC00603.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 1600,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
   "american-robin/20260322-DSC07638.jpg": {
     "model": "ILCE-7CM2",
     "lens": "FE 200-600mm F5.6-6.3 G OSS",
@@ -366,6 +398,14 @@
     "focal": 600,
     "aperture": 6.3,
     "shutter": "1/2500"
+  },
+  "anna-s-hummingbird/20261223-DSC00250.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 125,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
   },
   "barn-owl/20260525-DSC07879.jpg": {
     "model": "ILCE-7CM2",
@@ -1134,6 +1174,38 @@
     "focal": 600,
     "aperture": 6.3,
     "shutter": "1/2000"
+  },
+  "bushtit/20261223-DSC00301.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 160,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "bushtit/20261223-DSC00302.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 160,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "bushtit/20261223-DSC00304.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 160,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "bushtit/20261223-DSC00311.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 200,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
   },
   "bushtit/Bushtit.jpg": {
     "model": "ILCE-7CM2",
@@ -1983,6 +2055,46 @@
     "aperture": 6.3,
     "shutter": "1/2000"
   },
+  "eared-grebe/20261223-DSC00357.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 200,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "eared-grebe/20261223-DSC00366.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 250,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "eared-grebe/20261223-DSC00368.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 250,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "eared-grebe/20261223-DSC00387.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 250,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "eared-grebe/20261223-DSC00453.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 1600,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
   "egyptian-goose/20260408-DSC09701.jpg": {
     "model": "ILCE-7CM2",
     "lens": "FE 200-600mm F5.6-6.3 G OSS",
@@ -2390,6 +2502,46 @@
     "focal": 571,
     "aperture": 6.3,
     "shutter": "1/3200"
+  },
+  "foster-s-tern/20261223-DSC00241.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 100,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "foster-s-tern/20261223-DSC00243.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 125,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "foster-s-tern/20261223-DSC00245.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 125,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "foster-s-tern/20261223-DSC00254.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 125,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "foster-s-tern/20261223-DSC00263.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 125,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
   },
   "foster-s-tern/Tern.jpg": {
     "model": "ILCE-7CM2",
@@ -3199,6 +3351,14 @@
     "aperture": 6.3,
     "shutter": "1/4000"
   },
+  "house-finch/20261223-DSC00216.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 400,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
   "house-sparrow/20260420-DSC03178.jpg": {
     "model": "ILCE-7CM2",
     "lens": "FE 200-600mm F5.6-6.3 G OSS",
@@ -3967,6 +4127,62 @@
     "aperture": 6.3,
     "shutter": "1/800"
   },
+  "merlin/20261223-DSC00483.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 640,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "merlin/20261223-DSC00484.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "merlin/20261223-DSC00487.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 640,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "merlin/20261223-DSC00488.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "merlin/20261223-DSC00490.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 640,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "merlin/20261223-DSC00491.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 640,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "merlin/20261223-DSC00493.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 640,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
   "monarch-butterfly/20260525-DSC08554.jpg": {
     "model": "ILCE-7CM2",
     "lens": "FE 200-600mm F5.6-6.3 G OSS",
@@ -4167,6 +4383,22 @@
     "aperture": 6.3,
     "shutter": "1/1600"
   },
+  "northern-harrier/20261223-DSC00275.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 250,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "northern-harrier/20261223-DSC00276.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 125,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
   "northern-house-wren/20260415-DSC02212.jpg": {
     "model": "ILCE-7CM2",
     "lens": "FE 200-600mm F5.6-6.3 G OSS",
@@ -4358,6 +4590,14 @@
     "focal": 600,
     "aperture": 6.3,
     "shutter": "1/2500"
+  },
+  "pied-billed-grebe/20261223-DSC00269.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 640,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
   },
   "red-billed-leiothrix/20261101-DSC05906.jpg": {
     "model": "ILCE-7CM2",
@@ -4631,6 +4871,46 @@
     "aperture": 6.3,
     "shutter": "1/1600"
   },
+  "red-tailed-hawk/20261223-DSC00225.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 500,
+    "focal": 594,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "red-tailed-hawk/20261223-DSC00291.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 200,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "red-tailed-hawk/20261223-DSC00292.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 320,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "red-tailed-hawk/20261223-DSC00300.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 640,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "red-tailed-hawk/20261223-DSC00342.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 800,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
   "red-tailed-hawk/Red-tailed Hawk.jpg": {
     "model": "ILCE-7CM2",
     "lens": "FE 200-600mm F5.6-6.3 G OSS",
@@ -4870,6 +5150,38 @@
     "focal": 600,
     "aperture": 6.3,
     "shutter": "1/2000"
+  },
+  "ruby-crowned-kinglet/20261223-DSC00329.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 12800,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "ruby-crowned-kinglet/20261223-DSC00332.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 12800,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "ruby-crowned-kinglet/20261223-DSC00335.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 12800,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
+  },
+  "ruby-crowned-kinglet/20261223-DSC00336.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 12800,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/1600"
   },
   "ruddy-duck/20261129-DSC08624.jpg": {
     "model": "ILCE-7CM2",
@@ -5899,6 +6211,86 @@
     "model": "ILCE-7CM2",
     "lens": "FE 200-600mm F5.6-6.3 G OSS",
     "iso": 400,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "white-tailed-kite/20261223-DSC00478.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 500,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "white-tailed-kite/20261223-DSC00499.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 400,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "white-tailed-kite/20261223-DSC00508.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 400,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "white-tailed-kite/20261223-DSC00513.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 400,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "white-tailed-kite/20261223-DSC00525.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 800,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "white-tailed-kite/20261223-DSC00527.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 1000,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "white-tailed-kite/20261223-DSC00530.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 1000,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "white-tailed-kite/20261223-DSC00535.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 1000,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "white-tailed-kite/20261223-DSC00539.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 1000,
+    "focal": 600,
+    "aperture": 6.3,
+    "shutter": "1/3200"
+  },
+  "white-tailed-kite/20261223-DSC00567.jpg": {
+    "model": "ILCE-7CM2",
+    "lens": "FE 200-600mm F5.6-6.3 G OSS",
+    "iso": 800,
     "focal": 600,
     "aperture": 6.3,
     "shutter": "1/3200"

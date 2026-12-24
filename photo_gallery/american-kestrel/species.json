@@ -47,8 +47,68 @@
         "precision": "park"
       }
     },
-    "20261214-DSC09877.jpg": {"caption": "In flight against blue sky", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location"}},
-    "20261214-DSC09881.jpg": {"caption": "In flight with wings raised", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location"}},
-"20261214-DSC09888.jpg": {"caption": "Perched on a fence post", "location": "Point Reyes, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-14", "precision": "broad outing location"}}
+    "20261214-DSC09877.jpg": {
+      "caption": "In flight against blue sky",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location"
+      }
+    },
+    "20261214-DSC09881.jpg": {
+      "caption": "In flight with wings raised",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location"
+      }
+    },
+    "20261214-DSC09888.jpg": {
+      "caption": "Perched on a fence post",
+      "location": "Point Reyes, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-14",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00582.jpg": {
+      "caption": "Female · feeding on a bare branch",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00593.jpg": {
+      "caption": "Female · lifting a morsel",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00601.jpg": {
+      "caption": "Female · looking down at prey",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00603.jpg": {
+      "caption": "Female · feeding with prey held in her talons",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    }
   }
 }

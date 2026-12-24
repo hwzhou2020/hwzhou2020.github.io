@@ -333,10 +333,11 @@
       },
       "counter": "american-kestrel-20261122-dsc07679-jpg"
     },
-    "count": 7,
+    "count": 11,
     "locations": [
       "Coyote Hills Regional Park, California",
-      "Point Reyes, California"
+      "Point Reyes, California",
+      "Sunnyvale, California"
     ],
     "location_details": [
       {
@@ -346,6 +347,11 @@
       },
       {
         "name": "Point Reyes, California",
+        "country": "United States",
+        "state": "California"
+      },
+      {
+        "name": "Sunnyvale, California",
         "country": "United States",
         "state": "California"
       }
@@ -495,13 +501,19 @@
       },
       "counter": "anna-s-hummingbird-20260415-dsc02598-jpg"
     },
-    "count": 8,
+    "count": 9,
     "locations": [
-      "Orange County, California"
+      "Orange County, California",
+      "Sunnyvale, California"
     ],
     "location_details": [
       {
         "name": "Orange County, California",
+        "country": "United States",
+        "state": "California"
+      },
+      {
+        "name": "Sunnyvale, California",
         "country": "United States",
         "state": "California"
       }
@@ -1309,11 +1321,12 @@
       },
       "counter": "bushtit-20261206-dsc09479-jpg"
     },
-    "count": 6,
+    "count": 10,
     "locations": [
       "Descanso Gardens, California",
       "Irvine, California",
-      "Stanford, California"
+      "Stanford, California",
+      "Sunnyvale, California"
     ],
     "location_details": [
       {
@@ -1328,6 +1341,11 @@
       },
       {
         "name": "Stanford, California",
+        "country": "United States",
+        "state": "California"
+      },
+      {
+        "name": "Sunnyvale, California",
         "country": "United States",
         "state": "California"
       }
@@ -2594,6 +2612,52 @@
     ]
   },
   {
+    "name": "Eared Grebe",
+    "category": "Birds",
+    "group": "Waterbirds",
+    "scientific_name": "",
+    "description": "In winter, the Eared Grebe has a dark cap, a pale cheek with a dusky patch, and a slender bill. The golden plumes behind its eyes appear in breeding season.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Eared_Grebe/overview"
+      }
+    ],
+    "slug": "eared-grebe",
+    "url": "/wildlife-gallery/eared-grebe/",
+    "cover": {
+      "filename": "20261223-DSC00453.jpg",
+      "path": "/photo_gallery/eared-grebe/20261223-DSC00453.jpg",
+      "thumbnail": "/assets/images/wildlife/eared-grebe/a287828f38fc04b7e429816d3f8e8e600c661bd8.webp",
+      "width": 2754,
+      "height": 1836,
+      "caption": "Nonbreeding plumage · swimming in golden reflections",
+      "location": "Sunnyvale, California",
+      "date": "2026-12-23T13:03:44",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 1600,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/3200"
+      },
+      "counter": "eared-grebe-20261223-dsc00453-jpg"
+    },
+    "count": 5,
+    "locations": [
+      "Sunnyvale, California"
+    ],
+    "location_details": [
+      {
+        "name": "Sunnyvale, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  {
     "name": "Egyptian Goose",
     "category": "Birds",
     "group": "Waterbirds",
@@ -2771,7 +2835,7 @@
       },
       "counter": "royal-tern-jpg"
     },
-    "count": 19,
+    "count": 24,
     "locations": [
       "Orange County, California",
       "Sunnyvale, California"
@@ -3667,7 +3731,7 @@
       },
       "counter": "house-finch-20261120-dsc06673-jpg"
     },
-    "count": 2,
+    "count": 3,
     "locations": [
       "Sunnyvale, California"
     ],
@@ -4314,6 +4378,52 @@
     ]
   },
   {
+    "name": "Merlin",
+    "category": "Birds",
+    "group": "Raptors & Owls",
+    "scientific_name": "",
+    "description": "The Merlin is a compact falcon that pursues small birds in fast, direct flight. Its streaked breast and banded tail stand out when it rests on an exposed perch.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Merlin/overview"
+      }
+    ],
+    "slug": "merlin",
+    "url": "/wildlife-gallery/merlin/",
+    "cover": {
+      "filename": "20261223-DSC00490.jpg",
+      "path": "/photo_gallery/merlin/20261223-DSC00490.jpg",
+      "thumbnail": "/assets/images/wildlife/merlin/92fa8abf0ea599874b7a46505b400f6983256438.webp",
+      "width": 2957,
+      "height": 1971,
+      "caption": "Looking down from a forked branch",
+      "location": "Sunnyvale, California",
+      "date": "2026-12-23T13:08:23",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 640,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/3200"
+      },
+      "counter": "merlin-20261223-dsc00490-jpg"
+    },
+    "count": 7,
+    "locations": [
+      "Sunnyvale, California"
+    ],
+    "location_details": [
+      {
+        "name": "Sunnyvale, California",
+        "country": "United States",
+        "state": "California"
+      }
+    ]
+  },
+  {
     "name": "Monarch Butterfly",
     "category": "Insects",
     "group": "",
@@ -4623,7 +4733,7 @@
       },
       "counter": "northern-harrier-20261214-dsc09659-jpg"
     },
-    "count": 7,
+    "count": 9,
     "locations": [
       "Point Reyes, California",
       "Sunnyvale, California"
@@ -5107,7 +5217,7 @@
       },
       "counter": "pied-billed-grebe-20261120-dsc06631-jpg"
     },
-    "count": 5,
+    "count": 6,
     "locations": [
       "Campbell, California",
       "Mountain View, California",
@@ -5361,13 +5471,14 @@
       },
       "counter": "red-tailed-hawk-20260830-dsc01972-jpg"
     },
-    "count": 11,
+    "count": 16,
     "locations": [
       "Channel Islands, California",
       "Coyote Hills Regional Park, California",
       "Cuyama Valley, California",
       "Mountain View, California",
-      "San Francisco Bay Area, California"
+      "San Francisco Bay Area, California",
+      "Sunnyvale, California"
     ],
     "location_details": [
       {
@@ -5392,6 +5503,11 @@
       },
       {
         "name": "San Francisco Bay Area, California",
+        "country": "United States",
+        "state": "California"
+      },
+      {
+        "name": "Sunnyvale, California",
         "country": "United States",
         "state": "California"
       }
@@ -5734,6 +5850,52 @@
         "name": "Maui, Hawaii",
         "country": "United States",
         "state": "Hawaii"
+      }
+    ]
+  },
+  {
+    "name": "Ruby-crowned Kinglet",
+    "category": "Birds",
+    "group": "Songbirds",
+    "scientific_name": "",
+    "description": "The Ruby-crowned Kinglet moves quickly through shrubs, often flicking its wings as it searches for insects. A male’s red crown can be hidden even at close range.",
+    "references": [
+      {
+        "title": "Cornell Lab of Ornithology: All About Birds",
+        "url": "https://www.allaboutbirds.org/guide/Ruby-crowned_Kinglet/overview"
+      }
+    ],
+    "slug": "ruby-crowned-kinglet",
+    "url": "/wildlife-gallery/ruby-crowned-kinglet/",
+    "cover": {
+      "filename": "20261223-DSC00329.jpg",
+      "path": "/photo_gallery/ruby-crowned-kinglet/20261223-DSC00329.jpg",
+      "thumbnail": "/assets/images/wildlife/ruby-crowned-kinglet/bd01524219c6b91568077a6a0167f85d9cf66081.webp",
+      "width": 2435,
+      "height": 1623,
+      "caption": "Facing the camera among green leaves",
+      "location": "Sunnyvale, California",
+      "date": "2026-12-23T12:21:36",
+      "featured": false,
+      "camera": {
+        "model": "ILCE-7CM2",
+        "lens": "FE 200-600mm F5.6-6.3 G OSS",
+        "iso": 12800,
+        "focal": 600,
+        "aperture": 6.3,
+        "shutter": "1/1600"
+      },
+      "counter": "ruby-crowned-kinglet-20261223-dsc00329-jpg"
+    },
+    "count": 4,
+    "locations": [
+      "Sunnyvale, California"
+    ],
+    "location_details": [
+      {
+        "name": "Sunnyvale, California",
+        "country": "United States",
+        "state": "California"
       }
     ]
   },
@@ -7223,13 +7385,19 @@
       },
       "counter": "white-tailed-kite-20261122-dsc07369-jpg"
     },
-    "count": 19,
+    "count": 29,
     "locations": [
-      "Coyote Hills Regional Park, California"
+      "Coyote Hills Regional Park, California",
+      "Sunnyvale, California"
     ],
     "location_details": [
       {
         "name": "Coyote Hills Regional Park, California",
+        "country": "United States",
+        "state": "California"
+      },
+      {
+        "name": "Sunnyvale, California",
         "country": "United States",
         "state": "California"
       }

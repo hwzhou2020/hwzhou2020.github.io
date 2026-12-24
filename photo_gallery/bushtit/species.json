@@ -39,9 +39,77 @@
         "precision": "broad outing location; no GPS coordinates"
       }
     },
-    "20261206-DSC09479.jpg": {"caption": "Perched on an oak branch", "location": "Stanford, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-06", "precision": "broad outing location; no GPS coordinates"}},
-    "20261206-DSC09491.jpg": {"caption": "Hanging head-down in foliage", "location": "Stanford, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-06", "precision": "broad outing location; no GPS coordinates"}},
-    "20261206-DSC09496.jpg": {"caption": "Reaching into foliage", "location": "Stanford, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-06", "precision": "broad outing location; no GPS coordinates"}},
-    "20261206-DSC09500.jpg": {"caption": "Perched facing away", "location": "Stanford, California", "location_source": {"type": "photographer_confirmed", "outing_date": "2026-12-06", "precision": "broad outing location; no GPS coordinates"}}
+    "20261206-DSC09479.jpg": {
+      "caption": "Perched on an oak branch",
+      "location": "Stanford, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-06",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261206-DSC09491.jpg": {
+      "caption": "Hanging head-down in foliage",
+      "location": "Stanford, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-06",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261206-DSC09496.jpg": {
+      "caption": "Reaching into foliage",
+      "location": "Stanford, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-06",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261206-DSC09500.jpg": {
+      "caption": "Perched facing away",
+      "location": "Stanford, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-06",
+        "precision": "broad outing location; no GPS coordinates"
+      }
+    },
+    "20261223-DSC00301.jpg": {
+      "caption": "Looking down from a dry stem",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00302.jpg": {
+      "caption": "Facing the camera among seed heads",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00304.jpg": {
+      "caption": "Hanging beneath a seed head",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00311.jpg": {
+      "caption": "Perched in profile against blue sky",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    }
   }
 }

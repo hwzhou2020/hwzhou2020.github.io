@@ -1,0 +1,78 @@
+{
+  "name": "Merlin",
+  "category": "Birds",
+  "group": "Raptors & Owls",
+  "cover": "20261223-DSC00490.jpg",
+  "description": "The Merlin is a compact falcon that pursues small birds in fast, direct flight. Its streaked breast and banded tail stand out when it rests on an exposed perch.",
+  "references": [
+    {
+      "title": "Cornell Lab of Ornithology: All About Birds",
+      "url": "https://www.allaboutbirds.org/guide/Merlin/overview"
+    }
+  ],
+  "photos": {
+    "20261223-DSC00484.jpg": {
+      "caption": "Perched between bare branches",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00490.jpg": {
+      "caption": "Looking down from a forked branch",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00483.jpg": {
+      "caption": "Looking over its shoulder between bare branches",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00487.jpg": {
+      "caption": "Facing the camera from a high perch",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00488.jpg": {
+      "caption": "Head turned to the left against blue sky",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00491.jpg": {
+      "caption": "Perched in the fork with its banded tail visible",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00493.jpg": {
+      "caption": "Close view of the streaked breast and hooked bill",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    }
+  }
+}

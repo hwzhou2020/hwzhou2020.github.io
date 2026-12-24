@@ -49,6 +49,15 @@
         "outing_date": "2026-12-05",
         "precision": "city"
       }
+    },
+    "20261223-DSC00269.jpg": {
+      "caption": "Swimming with a wake behind it",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
     }
   }
 }

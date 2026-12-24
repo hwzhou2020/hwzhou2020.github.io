@@ -1,0 +1,51 @@
+{
+  "name": "Ruby-crowned Kinglet",
+  "category": "Birds",
+  "group": "Songbirds",
+  "cover": "20261223-DSC00329.jpg",
+  "description": "The Ruby-crowned Kinglet moves quickly through shrubs, often flicking its wings as it searches for insects. A male’s red crown can be hidden even at close range.",
+  "references": [
+    {
+      "title": "Cornell Lab of Ornithology: All About Birds",
+      "url": "https://www.allaboutbirds.org/guide/Ruby-crowned_Kinglet/overview"
+    }
+  ],
+  "photos": {
+    "20261223-DSC00329.jpg": {
+      "caption": "Facing the camera among green leaves",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00332.jpg": {
+      "caption": "A glimpse of red through the foliage",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00335.jpg": {
+      "caption": "Red crown visible from behind",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00336.jpg": {
+      "caption": "Lifting a wing among the leaves",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    }
+  }
+}

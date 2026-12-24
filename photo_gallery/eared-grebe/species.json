@@ -1,0 +1,60 @@
+{
+  "name": "Eared Grebe",
+  "category": "Birds",
+  "group": "Waterbirds",
+  "cover": "20261223-DSC00453.jpg",
+  "description": "In winter, the Eared Grebe has a dark cap, a pale cheek with a dusky patch, and a slender bill. The golden plumes behind its eyes appear in breeding season.",
+  "references": [
+    {
+      "title": "Cornell Lab of Ornithology: All About Birds",
+      "url": "https://www.allaboutbirds.org/guide/Eared_Grebe/overview"
+    }
+  ],
+  "photos": {
+    "20261223-DSC00357.jpg": {
+      "caption": "Nonbreeding plumage · reflected in blue water",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00366.jpg": {
+      "caption": "Swimming in profile",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00368.jpg": {
+      "caption": "Leaving a narrow wake",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00387.jpg": {
+      "caption": "Looking back amid ripples",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    },
+    "20261223-DSC00453.jpg": {
+      "caption": "Nonbreeding plumage · swimming in golden reflections",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
+    }
+  }
+}

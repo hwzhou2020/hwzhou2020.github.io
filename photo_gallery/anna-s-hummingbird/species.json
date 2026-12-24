@@ -122,6 +122,15 @@
         ],
         "precision": "broad outing location; no GPS coordinates"
       }
+    },
+    "20261223-DSC00250.jpg": {
+      "caption": "Likely Anna’s Hummingbird · perched on a dry stem",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
     }
   }
 }

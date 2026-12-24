@@ -28,6 +28,15 @@
         "outing_date": "2026-11-20",
         "precision": "city"
       }
+    },
+    "20261223-DSC00216.jpg": {
+      "caption": "Male · perched among dry seed heads",
+      "location": "Sunnyvale, California",
+      "location_source": {
+        "type": "photographer_confirmed",
+        "outing_date": "2026-12-23",
+        "precision": "broad outing location"
+      }
     }
   }
 }
